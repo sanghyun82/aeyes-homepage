@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>STEP·STP 3D CAD 뷰어 - 측정, 단면도, 부품 내보내기 | AEYES 3D Viewer</title>
-  <meta name="description" content="설계 프로그램 없이 STEP(STP)·IGES·STL 3D 모델과 DXF·DWG 도면을 여는 Windows용 3D CAD 뷰어. 14일 무료 체험. 측정, 단면도, 분해도, 색상 편집, 선택한 부품만 STEP 내보내기, STEP 파일 합치기를 지원합니다.">
-  <meta name="keywords" content="STEP 뷰어, STP 뷰어, 스텝 파일 뷰어, 3D CAD 뷰어, IGES 뷰어, STL 뷰어, DXF 뷰어, DWG 뷰어, 3D 뷰어, STEP 파일 열기, STEP 측정, STEP 내보내기, STEP 합치기, STEP 병합, AEYES 3D Viewer">
+  <title>STEP·STP AI 연동 3D CAD 뷰어 - 측정, 단면도, 부품 내보내기 | AEYES 3D Viewer</title>
+  <meta name="description" content="설계 프로그램 없이 STEP(STP)·IGES·STL 3D 모델과 DXF·DWG 도면을 바로 열고, Claude Code·Codex 같은 AI 도구로 직접 다루는 Windows용 3D CAD 뷰어. 14일 무료 체험. 측정, 단면도, 분해도, 쉘 분해, 선택한 부품만 STEP 내보내기, STEP 파일 합치기를 지원합니다.">
+  <meta name="keywords" content="AI 3D 뷰어, MCP 3D 뷰어, Claude Code 3D 뷰어, Codex 3D 뷰어, STEP 뷰어, STP 뷰어, 스텝 파일 뷰어, 3D CAD 뷰어, IGES 뷰어, STL 뷰어, DXF 뷰어, DWG 뷰어, 3D 뷰어, STEP 파일 열기, STEP 측정, STEP 내보내기, STEP 합치기, STEP 병합, AEYES 3D Viewer">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://www.aeyes.co.kr/products/3d-viewer/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:site_name" content="AEYES">
-  <meta property="og:title" content="AEYES 3D Viewer - STEP·STP 3D CAD 뷰어">
-  <meta property="og:description" content="설계 프로그램 없이 STEP(STP)·IGES·STL 3D 모델과 DXF·DWG 도면을 여는 Windows용 3D CAD 뷰어. 14일 무료 체험. 측정, 단면도, 분해도, 선택한 부품만 STEP 내보내기, STEP 파일 합치기.">
+  <meta property="og:title" content="AEYES 3D Viewer - 바로 열고 AI로 다루는 3D CAD 뷰어">
+  <meta property="og:description" content="설계 프로그램 없이 STEP(STP)·IGES·STL 3D 모델과 DXF·DWG 도면을 바로 열고, Claude Code·Codex 등 AI 도구와 연동하는 Windows용 3D CAD 뷰어. 14일 무료 체험.">
   <meta property="og:url" content="https://www.aeyes.co.kr/products/3d-viewer/">
   <meta property="og:image" content="https://www.aeyes.co.kr/products/3d-viewer/assets/aeyes-3d-viewer-og.jpg">
   <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/viewer-icon.svg">
   <link rel="icon" type="image/png" href="assets/viewer-icon.png">
   <link rel="preload" href="../../assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=2">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -44,8 +44,9 @@
       "https://www.aeyes.co.kr/products/3d-viewer/assets/viewer-measure.webp",
       "https://www.aeyes.co.kr/products/3d-viewer/assets/viewer-section.webp"
     ],
-    "description": "설계 프로그램 없이 STEP·IGES·BREP·STL 3D 모델과 DXF·DWG 도면을 여는 Windows용 3D CAD 뷰어. 측정, 단면도, 분해도, 색상·투명도 편집, 선택한 부품만 STEP 내보내기, STEP 파일 합치기를 지원합니다.",
+    "description": "설계 프로그램 없이 STEP·IGES·BREP·STL 3D 모델과 DXF·DWG 도면을 바로 열고, Claude Code·Codex 등 AI 도구(MCP 서버)와 연동해 다루는 Windows용 3D CAD 뷰어. 측정, 단면도, 분해도, 색상·투명도 편집, 쉘 분해, 선택한 부품만 STEP 내보내기, STEP 파일 합치기를 지원합니다.",
     "featureList": [
+      "Claude Code·Codex 등 AI 도구 연동(MCP 서버)",
       "STEP·IGES·BREP·STL 3D 모델 보기",
       "DXF·DWG 2D 도면 보기, 측정, 편집",
       "면·모서리 클릭 측정",
@@ -53,8 +54,7 @@
       "부품 색상·투명도 편집",
       "선택한 부품만 STEP 내보내기",
       "여러 STEP 파일 합치기",
-      "쉘 분해: 바디를 면 단위로 나눠 숨기고 서피스로 내보내기",
-      "Claude Code·Codex 등 AI 도구 연동(MCP 서버)"
+      "쉘 분해: 바디를 면 단위로 나눠 숨기고 서피스로 내보내기"
     ],
     "offers": {
       "@type": "Offer",
@@ -103,18 +103,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "어떤 파일을 열 수 있나요?",
+        "name": "어떤 파일을 열 수 있나요? STEP과 STP는 다른가요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "3D 모델은 STEP 파일(.step, .stp — 스텝 파일, STP 파일이라고도 합니다)과 IGES(.iges, .igs), BREP, STL 파일을, 2D 도면은 DXF와 DWG 파일을 엽니다. DWG 도면은 DXF로 변환해서 열고, 고친 내용은 DXF로 저장합니다."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "STEP 파일과 STP 파일은 다른가요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "같은 형식입니다. STEP은 설계 프로그램 종류와 관계없이 3D 모델을 주고받으려고 만든 표준 형식(ISO 10303)이고, 파일 확장자가 .step 또는 .stp입니다. AEYES 3D Viewer는 두 확장자를 모두 엽니다."
+          "text": "3D 모델은 STEP(.step, .stp), IGES(.iges, .igs), BREP, STL 파일을, 2D 도면은 DXF와 DWG 파일을 엽니다. STEP과 STP는 같은 국제 표준 형식(ISO 10303)의 확장자 차이이며 둘 다 열 수 있습니다. DWG 도면은 DXF로 변환해 열고, 수정한 내용은 DXF로 저장합니다."
         }
       },
       {
@@ -127,50 +119,18 @@
       },
       {
         "@type": "Question",
-        "name": "STEP 파일에서 치수를 잴 수 있나요?",
+        "name": "Claude Code나 Codex 같은 AI 도구로 어디까지 할 수 있나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "네. 측정 도구에서 면이나 모서리를 클릭하면 지름·반지름·면적·둘레가 표시되고, 두 요소를 고르면 그 사이의 거리도 함께 표시됩니다. DXF·DWG 도면에서도 거리와 각도를 잴 수 있습니다."
+          "text": "1.4.9 버전부터 앱과 함께 설치되는 MCP 서버(aeyes-viewer-mcp.exe)를 한 번 등록하면, 파일 열기·보기 방향·부품 숨기기·단면도·분해도·화면 캡처·물성치와 바운딩 박스 계산을 말로 요청할 수 있습니다. 같은 PC의 같은 Windows 사용자만 연결할 수 있고, 라이선스는 앱과 똑같이 적용됩니다."
         }
       },
       {
         "@type": "Question",
-        "name": "선택한 부품만 STEP으로 내보낼 수 있나요?",
+        "name": "체험판과 정식판의 차이, 그리고 업데이트는 어떻게 되나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "네. 내보내지 않을 부품을 숨기거나 남길 부품만 분리한 뒤, STEP 내보내기에서 ‘표시된 부품·면만 내보내기’를 고르면 보이는 부품만 파일에 담깁니다."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "여러 STEP 파일을 하나로 합칠 수 있나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "네. 열어 둔 STEP 모델에 ‘STEP 삽입’으로 다른 STEP 파일을 더한 뒤 저장하면 한 파일로 합쳐집니다(STEP 병합). 삽입한 파일은 원래 좌표 그대로 놓이므로, 좌표계가 서로 맞춰진 파일을 합칠 때 쓰세요."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Claude Code나 Codex 같은 AI 도구로 뷰어를 다룰 수 있나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "네. 1.4.9 버전부터 앱과 함께 설치되는 MCP 서버(aeyes-viewer-mcp.exe)를 AI 도구에 한 번 등록하면, 파일 열기·보기 방향·단면도·분해도·화면 캡처·물성치 계산을 말로 요청할 수 있습니다. 같은 PC의 같은 Windows 사용자만 연결할 수 있고, 라이선스는 앱과 똑같이 적용됩니다."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "가격은 얼마인가요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "영구 라이선스는 PC 1대에 300,000원(부가세 별도)입니다. 출시 프로모션 가격이며, 프로모션 기간이 끝나면 오를 수 있습니다. 구매 전에 14일 동안 무료로 써 볼 수 있습니다."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "체험판과 정식판은 무엇이 다른가요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "기능은 같습니다. 체험은 PC 1대당 한 번, 14일 동안 쓸 수 있고, 그 뒤에는 라이선스가 필요합니다. 프로그램을 지우고 다시 설치해도 체험 기간은 다시 시작되지 않습니다."
+          "text": "기능은 같습니다. 체험은 PC 1대당 한 번, 14일 동안 쓸 수 있으며 프로그램을 지우고 다시 설치해도 체험 기간은 다시 시작되지 않습니다. 앱이 작업하는 동안 새 버전을 내려받아 다시 시작할 때 자동 적용하며, 영구 라이선스는 이렇게 추가되는 기능을 계속 받습니다."
         }
       },
       {
@@ -199,18 +159,10 @@
       },
       {
         "@type": "Question",
-        "name": "업데이트는 어떻게 받나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "앱이 작업하는 동안 새 버전을 내려받고, 다시 시작할 때 적용합니다. 영구 라이선스는 이렇게 추가되는 기능을 계속 받습니다."
-        }
-      },
-      {
-        "@type": "Question",
         "name": "설치할 때 Windows 확인 창이 뜨는데 괜찮나요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "설치 파일에 아직 코드 서명이 없어서 Windows가 확인 창을 띄울 수 있습니다. 이 페이지의 다운로드 버튼으로 받은 파일인지 확인하세요. 파일의 SHA-256 값을 다운로드 항목에 적힌 값과 비교하면 파일이 바뀌지 않았는지 확인할 수 있습니다. 확인 방법은 다운로드 항목에 적어 두었습니다."
+          "text": "설치 파일에 아직 코드 서명이 없어서 Windows가 확인 창을 띄울 수 있습니다. 이 페이지의 다운로드 버튼으로 받은 파일인지 확인하고, 다운로드 항목의 SHA-256 값과 비교해 파일이 바뀌지 않았는지 확인한 뒤 진행하세요."
         }
       }
     ]
@@ -227,11 +179,11 @@
         <span class="product-name">3D Viewer</span>
       </a>
       <nav aria-label="제품 페이지 메뉴" class="site-nav">
-        <a class="nav-section" href="#strengths">강점</a>
-        <a class="nav-section" href="#step">STEP 기능</a>
         <a class="nav-section" href="#ai">AI 연동</a>
+        <a class="nav-section" href="#step">STEP 기능</a>
+        <a class="nav-section" href="#screens">주요 화면</a>
         <a class="nav-section" href="#pricing">가격</a>
-        <a class="nav-section" href="#faq">자주 묻는 질문</a>
+        <a class="nav-section" href="#faq">FAQ</a>
         <a class="button button-primary button-small" href="#download">체험판 다운로드 <span class="arrow" aria-hidden="true">↓</span></a>
       </nav>
     </div>
@@ -242,14 +194,14 @@
       <div class="container hero-inner">
         <div class="hero-top">
           <div class="hero-copy">
-            <p class="eyebrow"><span class="square" aria-hidden="true"></span>WINDOWS <span aria-hidden="true">/</span> 3D CAD 뷰어</p>
-            <h1 id="headline">설계 프로그램 없이 여는 <br><span>3D CAD 뷰어.</span></h1>
-            <p class="hero-description">AEYES 3D Viewer는 STEP(STP)·IGES·STL 모델과 DXF·DWG 도면을 바로 여는 Windows용 3D CAD 뷰어입니다. 돌려 보고, 재고, 필요한 부품만 골라 내보냅니다. 설계는 하지 않지만 도면은 봐야 하는 팀을 위해 만들었습니다.</p>
+            <p class="eyebrow"><span class="square" aria-hidden="true"></span>WINDOWS <span aria-hidden="true">/</span> AI 연동 3D CAD 뷰어</p>
+            <h1 id="headline">바로 열고 AI로 다루는 <br><span>3D CAD 뷰어.</span></h1>
+            <p class="hero-description">AEYES 3D Viewer는 설계 프로그램 없이 STEP(STP)·IGES·STL 모델과 DXF·DWG 도면을 바로 여는 Windows용 3D CAD 뷰어입니다. 직접 돌려 보고 재고 내보내는 것은 물론, Claude Code·Codex 같은 AI 도구로 뷰어 작업을 맡길 수 있습니다.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="#download">14일 체험판 다운로드 <span class="arrow" aria-hidden="true">↓</span></a>
-              <a class="button button-outline" href="#strengths">강점 보기 <span class="arrow" aria-hidden="true">↓</span></a>
+              <a class="button button-outline" href="#ai">AI 연동 보기 <span class="arrow" aria-hidden="true">↓</span></a>
             </div>
-            <p class="hero-meta">Windows 10 · 11 (64비트) · 버전 1.4.10 · 영구 라이선스 300,000원(부가세 별도)</p>
+            <p class="hero-meta">Windows 10 · 11 (64비트) · 버전 1.4.10 · 영구 라이선스 300,000원(부가세 별도) · Android 별도 제공</p>
           </div>
           <div class="hero-side">
             <div class="hero-facts">
@@ -266,6 +218,14 @@
               <ul class="tags" aria-label="지원하는 2D 파일 형식">
                 <li>DXF</li>
                 <li>DWG</li>
+              </ul>
+            </div>
+            <div class="hero-facts">
+              <span class="facts-label">AI 연동</span>
+              <ul class="tags" aria-label="지원하는 AI 연동 방식">
+                <li>MCP 서버</li>
+                <li>Claude Code</li>
+                <li>Codex</li>
               </ul>
             </div>
           </div>
@@ -293,70 +253,78 @@
             <p class="eyebrow">01 / FOR WHOM</p>
             <h2 id="who-title">설계는 하지 않아도, <br>3D 도면은 매일 봐야 하는 팀에게.</h2>
           </div>
-          <p class="section-note">받은 STEP 파일을 확인하려고 설계 프로그램을 띄울 필요가 없습니다. PC에 설치해 쓰는 캐드 뷰어라, 도면 파일을 인터넷에 올리지 않습니다.</p>
+          <p class="section-note">받은 STEP 파일을 확인하려고 무거운 설계 프로그램을 띄울 필요가 없습니다. PC에 설치해 쓰는 로컬 캐드 뷰어라 도면 파일을 인터넷에 올리지 않습니다.</p>
         </div>
         <ul class="audience" role="list">
           <li>
             <strong>구매 · 영업</strong>
-            <p>받은 3D 파일을 열어 형상과 크기를 확인하고, 견적이나 발주 전에 치수를 재 봅니다.</p>
+            <p>받은 3D 파일을 바로 열어 형상과 치수를 재고, AI로 바운딩 박스와 물성치를 계산해 견적이나 발주 전에 확인합니다.</p>
           </li>
           <li>
             <strong>생산 · 조립</strong>
-            <p>분해도와 단면도로 조립 구조를 살펴보고, 필요한 부품만 따로 띄워 봅니다.</p>
+            <p>분해도와 단면도로 조립 구조를 살펴보고, 필요한 부품만 따로 띄워 작업 지시용 화면을 캡처합니다.</p>
           </li>
           <li>
             <strong>품질 · 검사</strong>
-            <p>면과 모서리를 클릭해 지름, 거리, 면적을 확인합니다.</p>
+            <p>면과 모서리를 클릭해 지름·거리·면적을 확인하고, DXF·DWG 2D 도면도 한 프로그램에서 함께 봅니다.</p>
           </li>
           <li>
             <strong>가공 · 협력사</strong>
-            <p>어셈블리에서 맡은 부품만 골라 STEP으로 내보내거나, 받은 파일들을 하나로 합칩니다.</p>
+            <p>어셈블리에서 맡은 부품이나 면만 골라 STEP으로 내보내고, 좌표가 맞춰진 여러 파일을 하나로 합칩니다.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <section class="section section-paper" aria-labelledby="strengths-title">
-      <div id="strengths" class="container">
+    <section class="section section-paper" aria-labelledby="ai-title">
+      <div id="ai" class="container">
         <div class="section-top">
           <div>
-            <p class="eyebrow">02 / STRENGTHS</p>
-            <h2 id="strengths-title">STEP 파일을 가볍게 열고, 쉽게 확인합니다.</h2>
+            <p class="eyebrow">02 / AI INTEGRATION</p>
+            <h2 id="ai-title">Claude Code·Codex에게 <br>뷰어 작업을 맡기세요.</h2>
           </div>
-          <p class="section-note">뷰어에 필요한 기능을 보기·표시·어셈블리·도구 네 개의 탭에 모았습니다.</p>
+          <p class="section-note">앱과 함께 설치되는 MCP 서버로 AI 도구가 뷰어를 직접 다룹니다. 1.4.9 버전부터 기본 포함되며, 설치된 앱은 자동 업데이트로 받습니다.</p>
         </div>
-        <ul class="strengths" role="list">
-          <li class="strength">
-            <span class="strength-no">01</span>
-            <h3>빠른 실행</h3>
-            <p>설계 프로그램을 띄우지 않고 뷰어만 가볍게 실행해 파일을 바로 확인합니다.</p>
-          </li>
-          <li class="strength">
-            <span class="strength-no">02</span>
-            <h3>어렵지 않은 화면</h3>
-            <p>자주 쓰는 명령이 탭마다 한 줄로 놓여 있습니다. 설계 프로그램에 익숙하지 않아도 금방 찾습니다.</p>
-          </li>
-          <li class="strength">
-            <span class="strength-no">03</span>
-            <h3>클릭으로 하는 측정</h3>
-            <p>면이나 모서리를 클릭하면 지름·반지름·면적·둘레를 자동으로 표시하고, 두 요소를 고르면 거리도 함께 보여 줍니다.</p>
-          </li>
-          <li class="strength">
-            <span class="strength-no">04</span>
-            <h3>색상 · 투명도 편집</h3>
-            <p>부품마다 색상과 투명도를 바꿔 구분하기 쉽게 만듭니다. 원래 파일 색상으로 되돌릴 수 있습니다.</p>
-          </li>
-          <li class="strength">
-            <span class="strength-no">05</span>
-            <h3>다양한 보기 기능</h3>
-            <p>단면도, 분해도, 숨기기와 분리, 표준 뷰, 은선 제거와 와이어프레임, 바운딩 박스, 물성치를 제공합니다.</p>
-          </li>
-          <li class="strength">
-            <span class="strength-no">06</span>
-            <h3>DXF · DWG 도면도 함께</h3>
-            <p>DXF와 DWG 도면을 열어 레이어별로 보고, 치수를 재고, 간단한 편집까지 합니다.</p>
-          </li>
-        </ul>
+
+        <div class="feature-row">
+          <div class="feature-copy">
+            <p class="feature-label">MCP SERVER</p>
+            <h3>한 번 등록하면,<br> 평소 말투로 요청합니다.</h3>
+            <p>MCP(Model Context Protocol)는 AI 도구가 다른 프로그램을 쓸 수 있게 이어 주는 표준입니다. AEYES 3D Viewer의 MCP 서버를 등록하면 AI가 뷰어를 열어 파일을 불러오고, 보기 방향·단면도·분해도를 바꾸고, 부피·무게중심·바운딩 박스를 계산한 뒤 캡처한 화면으로 결과를 보여 줍니다.</p>
+            <ol class="howto" role="list">
+              <li>AEYES 3D Viewer 1.4.9 이상 설치</li>
+              <li>PowerShell에서 명령 한 줄로 AI 도구에 등록</li>
+              <li>AI 도구에서 원하는 작업을 그대로 요청</li>
+            </ol>
+            <p class="feature-note">같은 PC의 같은 Windows 사용자만 연결할 수 있고, 라이선스는 앱과 똑같이 적용됩니다. 재질 지정·쉘 분해 같은 편집과 마우스로 고르는 기능은 MCP로 하지 않습니다.</p>
+          </div>
+          <figure class="feature-media">
+            <div class="frame mcp-setup">
+              <div class="mcp-command">
+                <p class="mcp-label">Claude Code</p>
+                <code>claude mcp add --scope user aeyes-viewer -- "$env:LOCALAPPDATA\AEYES.Aeyes3DViewer\current\aeyes-viewer-mcp.exe"</code>
+              </div>
+              <div class="mcp-command">
+                <p class="mcp-label">Codex</p>
+                <code>codex mcp add aeyes-viewer -- "$env:LOCALAPPDATA\AEYES.Aeyes3DViewer\current\aeyes-viewer-mcp.exe"</code>
+              </div>
+              <p class="mcp-hint">MCP를 지원하는 다른 AI 도구에는 위 경로의 aeyes-viewer-mcp.exe를 실행 명령으로 등록하면 됩니다. 이 파일을 그냥 실행하면 등록 명령을 보여 줍니다.</p>
+            </div>
+            <figcaption class="media-caption">등록 명령 · PowerShell에서 한 번만 실행</figcaption>
+          </figure>
+        </div>
+
+        <div class="prompt-block">
+          <h3 class="prompt-title">이렇게 요청해 보세요</h3>
+          <ul class="prompts" role="list">
+            <li><p>“뷰어를 열고 D:\도면\펌프.step을 불러와서 등각보기로 캡처해 줘.”</p><span>파일 열기 · 표준 보기 · 화면 캡처</span></li>
+            <li><p>“디자인 트리에서 볼트를 모두 숨기고, 위에서 본 화면을 보여 줘.”</p><span>디자인 트리 · 숨기기 · 보기 방향</span></li>
+            <li><p>“윗면 기준으로 단면도를 켜고 안쪽 구조를 캡처해 줘.”</p><span>단면도 · 화면 캡처</span></li>
+            <li><p>“분해도를 50%로 펼친 화면을 C:\보고서\분해도.png로 저장해 줘.”</p><span>분해도 · 캡처 저장</span></li>
+            <li><p>“전체 부피와 표면적, 무게중심을 계산해서 표로 정리해 줘.”</p><span>물성치</span></li>
+            <li><p>“이 조립품의 바운딩 박스 크기를 알려 줘. 포장 상자 크기를 정하려고 해.”</p><span>바운딩 박스</span></li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -365,9 +333,9 @@
         <div class="section-top">
           <div>
             <p class="eyebrow">03 / STEP TOOLS</p>
-            <h2 id="step-title">받은 STEP 파일을, <br>필요한 대로 다시 묶습니다.</h2>
+            <h2 id="step-title">받은 STEP 파일을, <br>필요한 대로 골라내고 묶습니다.</h2>
           </div>
-          <p class="section-note">설계 프로그램 없이도 어셈블리에서 부품을 골라내고, 여러 파일을 하나로 합칩니다.</p>
+          <p class="section-note">설계 프로그램 없이도 어셈블리에서 부품과 면을 추출하고, 여러 STEP 파일을 하나로 합칩니다.</p>
         </div>
 
         <div id="export" class="feature-row">
@@ -440,6 +408,31 @@
             <figcaption class="media-caption">설명용 도식 · 좌표가 맞춰진 파일을 한 어셈블리로</figcaption>
           </figure>
         </div>
+
+        <div id="shell" class="feature-row">
+          <div class="feature-copy">
+            <p class="feature-label">SHELL EXPLODE</p>
+            <h3>바디를 면 단위로 나눠<br class="desktop-break"> 필요한 서피스만 추출.</h3>
+            <p>선택한 바디를 개별 면으로 분해해 필요 없는 면을 골라 숨깁니다. 이후 ‘표시된 부품·면만 내보내기’를 고르면 남긴 면만 서피스 STEP 파일로 저장됩니다.</p>
+            <ol class="howto" role="list">
+              <li>디자인 트리에서 바디를 고르고 어셈블리 탭의 ‘쉘 분해’ 실행</li>
+              <li>필요 없는 면을 차례로 골라 숨기기</li>
+              <li>‘표시된 부품·면만 내보내기’로 남긴 면만 서피스로 저장</li>
+            </ol>
+          </div>
+          <figure class="feature-media">
+            <div class="frame">
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/viewer-shell-still.webp" width="1598" height="938">
+                <img src="assets/viewer-shell.webp" width="1598" height="938" alt="쉘 분해 과정을 보여 주는 움직이는 화면. 디자인 트리에서 베이스 플레이트와 허브를 고르고 어셈블리 탭의 ‘쉘 분해’를 누르면 두 바디가 면 22개로 나뉩니다. 플레이트의 앞면과 윗면, 허브의 바깥 면을 차례로 골라 숨기면 허브는 축을 감싼 안쪽 면만 남습니다." loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption class="media-caption">
+              <span>실제 앱 화면 · 쉘 분해와 면 선택 숨기기</span>
+              <a class="text-link" href="assets/viewer-shell.webp" target="_blank" rel="noopener" aria-label="쉘 분해 화면 크게 보기 (새 탭)">크게 보기 <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -447,112 +440,51 @@
       <div id="screens" class="container">
         <div class="section-top">
           <div>
-            <p class="eyebrow">04 / SCREENS</p>
-            <h2 id="screens-title">측정, 단면도, 분해도를 화면으로 확인하세요.</h2>
+            <p class="eyebrow">04 / VIEW &amp; MEASURE</p>
+            <h2 id="screens-title">측정, 단면도, 분해도와 <br>2D 도면까지 한 화면에서.</h2>
           </div>
-          <p class="section-note">모두 실제 앱 화면이며, 앱에 들어 있는 예제 파일로 찍었습니다. 눌러서 크게 볼 수 있습니다.</p>
+          <p class="section-note">보기·표시·어셈블리·도구 네 개 탭에 필수 명령만 모았습니다. 아래는 모두 내장 예제 파일로 찍은 실제 앱 화면이며, 눌러서 크게 볼 수 있습니다.</p>
         </div>
         <div class="gallery">
           <figure class="shot-card">
             <a href="assets/viewer-measure.webp" target="_blank" rel="noopener" aria-label="측정 화면 크게 보기 (새 탭)">
               <img src="assets/viewer-measure.webp" width="1299" height="740" alt="측정 화면. 축의 원통면과 브래킷의 평면을 선택해 지름 20 mm, 면적, 두 요소 사이 최소 거리 60 mm가 표시됩니다." loading="lazy" decoding="async">
             </a>
-            <figcaption><strong>측정</strong><span>면과 모서리를 클릭하면 지름, 면적, 둘레가 나오고 두 요소 사이의 거리가 모델 위에 표시됩니다.</span></figcaption>
+            <figcaption><strong>클릭 측정</strong><span>면과 모서리를 클릭하면 지름·반지름·면적·둘레가 나오고, 두 요소를 고르면 그 사이의 거리가 모델 위에 표시됩니다.</span></figcaption>
           </figure>
           <figure class="shot-card">
             <a href="assets/viewer-section.webp" target="_blank" rel="noopener" aria-label="단면도 화면 크게 보기 (새 탭)">
               <img src="assets/viewer-section.webp" width="1299" height="740" alt="단면도 화면. 기준면, 오프셋 거리, 회전 각도를 조절하는 패널과 해칭이 표시된 조립품 단면이 보입니다." loading="lazy" decoding="async">
             </a>
-            <figcaption><strong>단면도</strong><span>기준면과 오프셋, 회전 각도를 바꿔 가며 내부를 잘라 봅니다. 단면은 해칭으로 표시합니다.</span></figcaption>
+            <figcaption><strong>단면도</strong><span>기준면과 오프셋, 회전 각도를 바꿔 가며 내부를 잘라 봅니다. 단면은 해칭으로 표시하고 은선 제거·와이어프레임 전환도 지원합니다.</span></figcaption>
           </figure>
           <figure class="shot-card">
             <a href="assets/viewer-explode.webp" target="_blank" rel="noopener" aria-label="분해도 화면 크게 보기 (새 탭)">
               <img src="assets/viewer-explode.webp" width="1299" height="740" alt="분해도 화면. 분해 거리 55%에서 조립품의 부품과 볼트가 서로 떨어져 표시됩니다." loading="lazy" decoding="async">
             </a>
-            <figcaption><strong>분해도</strong><span>슬라이더를 움직여 조립품을 펼치고, 부품이 어떻게 맞물리는지 확인합니다.</span></figcaption>
+            <figcaption><strong>분해도</strong><span>슬라이더를 움직여 조립품을 펼치고, 부품이 어떻게 맞물리는지 확인합니다. 바운딩 박스와 물성치 계산도 함께 제공합니다.</span></figcaption>
           </figure>
           <figure class="shot-card">
             <a href="assets/viewer-appearance.webp" target="_blank" rel="noopener" aria-label="색상과 투명도 편집 화면 크게 보기 (새 탭)">
               <img src="assets/viewer-appearance.webp" width="1299" height="740" alt="외관 화면. 색상 팔레트와 투명도 슬라이더가 있고, 브래킷 하나가 노란색 반투명으로 바뀌어 있습니다." loading="lazy" decoding="async">
             </a>
-            <figcaption><strong>색상 · 투명도</strong><span>부품을 골라 색상과 투명도를 바꿉니다. 가려진 부품을 비쳐 보이게 할 때도 씁니다.</span></figcaption>
-          </figure>
-          <figure class="shot-card is-wide">
-            <a href="assets/viewer-shell.webp" target="_blank" rel="noopener" aria-label="쉘 분해 화면 크게 보기 (새 탭)">
-              <picture>
-                <source media="(prefers-reduced-motion: reduce)" srcset="assets/viewer-shell-still.webp" width="1598" height="938">
-                <img src="assets/viewer-shell.webp" width="1598" height="938" alt="쉘 분해 과정을 보여 주는 움직이는 화면. 디자인 트리에서 베이스 플레이트와 허브를 고르고 어셈블리 탭의 ‘쉘 분해’를 누르면 두 바디가 면 22개로 나뉩니다. 플레이트의 앞면과 윗면, 허브의 바깥 면을 차례로 골라 숨기면 허브는 축을 감싼 안쪽 면만 남습니다." loading="lazy" decoding="async">
-              </picture>
-            </a>
-            <figcaption><strong>쉘 분해</strong><span>선택한 바디를 면 단위로 나눠 필요 없는 면을 골라 숨깁니다. STEP 내보내기에서 ‘표시된 부품·면만 내보내기’를 고르면 남긴 면만 서피스로 저장됩니다.</span></figcaption>
+            <figcaption><strong>색상 · 투명도</strong><span>부품마다 색상과 투명도를 바꿔 가려진 부품을 비쳐 보이게 하거나 구분하기 쉽게 만듭니다. 원래 파일 색상으로 되돌릴 수 있습니다.</span></figcaption>
           </figure>
           <figure class="shot-card is-wide">
             <a href="assets/viewer-dxf.webp" target="_blank" rel="noopener" aria-label="2D 도면 화면 크게 보기 (새 탭)">
               <img src="assets/viewer-dxf.webp" width="1598" height="938" alt="2D 도면 화면. 예제 DXF 도면에서 두 점 사이의 거리 85.44 mm와 가로·세로 차이, 각도가 측정되어 있습니다." loading="lazy" decoding="async">
             </a>
-            <figcaption><strong>2D 도면</strong><span>DXF·DWG 도면에서 점과 요소를 골라 거리, 가로·세로 차이, 각도를 잽니다. 레이어를 켜고 끄거나 스케치·편집 탭으로 고칠 수 있습니다.</span></figcaption>
+            <figcaption><strong>2D 도면 (DXF · DWG)</strong><span>DXF·DWG 도면에서 점과 요소를 골라 거리, 가로·세로 차이, 각도를 잽니다. 레이어를 켜고 끄거나 스케치·편집 탭으로 간단히 고쳐 DXF로 저장할 수 있습니다.</span></figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="ai-title">
-      <div id="ai" class="container">
-        <div class="section-top">
-          <div>
-            <p class="eyebrow">05 / AI 연동</p>
-            <h2 id="ai-title">Claude Code·Codex에게 <br>뷰어 작업을 맡기세요.</h2>
-          </div>
-          <p class="section-note">앱과 함께 설치되는 MCP 서버로 AI 도구가 뷰어를 직접 다룹니다. 1.4.9 버전부터 들어 있으며, 설치된 앱은 자동 업데이트로 받습니다.</p>
-        </div>
-
-        <div class="feature-row">
-          <div class="feature-copy">
-            <p class="feature-label">MCP SERVER</p>
-            <h3>한 번 등록하면,<br> 평소 말투로 요청합니다.</h3>
-            <p>MCP(Model Context Protocol)는 AI 도구가 다른 프로그램을 쓸 수 있게 이어 주는 표준입니다. AEYES 3D Viewer의 MCP 서버를 등록하면 AI가 뷰어를 열어 파일을 불러오고, 보기 방향·단면도·분해도를 바꾸고, 부피·무게중심·바운딩 박스를 계산한 뒤 캡처한 화면으로 결과를 보여 줍니다.</p>
-            <ol class="howto" role="list">
-              <li>AEYES 3D Viewer 1.4.9 이상 설치</li>
-              <li>PowerShell에서 명령 한 줄로 AI 도구에 등록</li>
-              <li>AI 도구에서 원하는 작업을 그대로 요청</li>
-            </ol>
-            <p class="feature-note">같은 PC의 같은 Windows 사용자만 연결할 수 있고, 라이선스는 앱과 똑같이 적용됩니다. 재질 지정·쉘 분해 같은 편집과 마우스로 고르는 기능은 MCP로 하지 않습니다.</p>
-          </div>
-          <figure class="feature-media">
-            <div class="frame mcp-setup">
-              <div class="mcp-command">
-                <p class="mcp-label">Claude Code</p>
-                <code>claude mcp add --scope user aeyes-viewer -- "$env:LOCALAPPDATA\AEYES.Aeyes3DViewer\current\aeyes-viewer-mcp.exe"</code>
-              </div>
-              <div class="mcp-command">
-                <p class="mcp-label">Codex</p>
-                <code>codex mcp add aeyes-viewer -- "$env:LOCALAPPDATA\AEYES.Aeyes3DViewer\current\aeyes-viewer-mcp.exe"</code>
-              </div>
-              <p class="mcp-hint">MCP를 지원하는 다른 AI 도구에는 위 경로의 aeyes-viewer-mcp.exe를 실행 명령으로 등록하면 됩니다. 이 파일을 그냥 실행하면 등록 명령을 보여 줍니다.</p>
-            </div>
-            <figcaption class="media-caption">등록 명령 · PowerShell에서 한 번만 실행</figcaption>
-          </figure>
-        </div>
-
-        <div class="prompt-block">
-          <h3 class="prompt-title">이렇게 요청해 보세요</h3>
-          <ul class="prompts" role="list">
-            <li><p>“뷰어를 열고 D:\도면\펌프.step을 불러와서 등각보기로 캡처해 줘.”</p><span>파일 열기 · 표준 보기 · 화면 캡처</span></li>
-            <li><p>“디자인 트리에서 볼트를 모두 숨기고, 위에서 본 화면을 보여 줘.”</p><span>디자인 트리 · 숨기기 · 보기 방향</span></li>
-            <li><p>“윗면 기준으로 단면도를 켜고 안쪽 구조를 캡처해 줘.”</p><span>단면도 · 화면 캡처</span></li>
-            <li><p>“분해도를 50%로 펼친 화면을 C:\보고서\분해도.png로 저장해 줘.”</p><span>분해도 · 캡처 저장</span></li>
-            <li><p>“전체 부피와 표면적, 무게중심을 계산해서 표로 정리해 줘.”</p><span>물성치</span></li>
-            <li><p>“이 조립품의 바운딩 박스 크기를 알려 줘. 포장 상자 크기를 정하려고 해.”</p><span>바운딩 박스</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-paper" aria-labelledby="pricing-title">
+    <section class="section" aria-labelledby="pricing-title">
       <div id="pricing" class="container">
         <div class="section-top">
           <div>
-            <p class="eyebrow">06 / PRICING</p>
+            <p class="eyebrow">05 / PRICING</p>
             <h2 id="pricing-title">14일 무료 체험 후, 한 번만 구매합니다.</h2>
           </div>
           <p class="section-note">14일 동안 정식판과 같은 기능을 써 본 뒤, 앱 안에서 라이선스를 신청합니다.</p>
@@ -563,7 +495,7 @@
             <p class="plan-price">14일<small>무료</small></p>
             <p class="plan-note">설치하고 이메일을 확인하면 바로 시작합니다.</p>
             <ul class="plan-list" role="list">
-              <li>정식판과 같은 기능</li>
+              <li>정식판과 같은 기능 (AI 연동 포함)</li>
               <li>PC 1대당 한 번</li>
               <li>체험 중에도 라이선스 신청 가능</li>
             </ul>
@@ -595,11 +527,11 @@
       </div>
     </section>
 
-    <section class="section" aria-labelledby="download-title">
+    <section class="section section-paper" aria-labelledby="download-title">
       <div id="download" class="container">
         <div class="section-top">
           <div>
-            <p class="eyebrow">07 / DOWNLOAD</p>
+            <p class="eyebrow">06 / DOWNLOAD</p>
             <h2 id="download-title">AEYES 3D Viewer 체험판 다운로드.</h2>
           </div>
           <p class="section-note">설치한 뒤에는 앱이 새 버전을 스스로 내려받아 다음 실행 때 적용합니다.</p>
@@ -607,7 +539,7 @@
         <div class="download">
           <div class="download-card">
             <h3>Windows용 AEYES 3D Viewer</h3>
-            <p>설치 파일을 내려받아 실행하세요. 처음 실행할 때 이메일을 확인하면 14일 체험이 시작됩니다.</p>
+            <p>설치 파일을 내려받아 실행하세요. 처음 실행할 때 이메일을 확인하면 14일 체험이 시작되며, MCP 서버도 함께 설치됩니다.</p>
             <a class="button button-primary" href="https://github.com/sanghyun82/aeyes3dviewer-releases/releases/download/v1.4.10/Aeyes3DViewer-1.4.10-initial-setup-unsigned.exe" rel="noopener">체험판 다운로드 (113MB) <span class="arrow" aria-hidden="true">↓</span></a>
             <dl class="file-facts">
               <div><dt>버전</dt><dd>1.4.10</dd></div>
@@ -616,8 +548,8 @@
               <div><dt>SHA-256</dt><dd class="hash">134b049c87a6994d2d6157fc77566841c381616b8f34ea0de2f3ae2ec705a6b9</dd></div>
             </dl>
             <p class="download-note">설치 파일은 아직 코드 서명 전이라 Windows가 확인 창을 띄울 수 있습니다. 이 페이지에서 받은 파일인지, <span class="nowrap">SHA-256</span> 값이 위와 같은지 확인하고 진행하세요.</p>
-            <div class="hash-howto">
-              <strong>SHA-256 확인 방법</strong>
+            <details class="hash-howto">
+              <summary>SHA-256 확인 방법 보기</summary>
               <ol>
                 <li>시작 메뉴에서 ‘PowerShell’을 찾아 엽니다.</li>
                 <li>아래 명령을 복사해 붙여 넣고 Enter를 누릅니다.
@@ -625,11 +557,11 @@
                 <li><b>True</b>가 나오면 이 페이지의 파일과 같은 파일입니다. <b>False</b>가 나오면 설치하지 말고 다시 내려받거나 문의해 주세요.</li>
                 <li>파일을 다운로드 폴더가 아닌 곳에 받았다면, 명령에서 따옴표 안의 경로를 그 위치로 바꿔 주세요.</li>
               </ol>
-            </div>
+            </details>
           </div>
           <div class="download-card">
             <h3>Android 태블릿 · 폰</h3>
-            <p>Android 태블릿과 폰에서도 AEYES 3D Viewer를 쓸 수 있습니다. Android 앱은 태블릿 화면에 최적화되어 있습니다. Android 판은 라이선스가 Windows 판과 별도이고, DWG 열기 등 일부 기능이 다릅니다.</p>
+            <p>Android 태블릿과 폰에서도 AEYES 3D Viewer를 쓸 수 있습니다. 태블릿 화면에 최적화되어 있으며, 라이선스는 Windows 판과 별도이고 DWG 열기·AI 연동 등 일부 기능이 다릅니다.</p>
             <a class="button button-outline" href="https://github.com/sanghyun82/aeyes3dviewer-android-releases/releases/download/android-v1.6.0-13/AEYES-3D-Viewer-android-stable-13.apk" rel="noopener">APK 다운로드 (63MB) <span class="arrow" aria-hidden="true">↓</span></a>
             <dl class="file-facts">
               <div><dt>버전</dt><dd>1.6.0</dd></div>
@@ -643,11 +575,11 @@
       </div>
     </section>
 
-    <section class="section section-paper" aria-labelledby="faq-title">
+    <section class="section" aria-labelledby="faq-title">
       <div id="faq" class="container">
         <div class="section-top">
           <div>
-            <p class="eyebrow">08 / FAQ</p>
+            <p class="eyebrow">07 / FAQ</p>
             <h2 id="faq-title">사용 환경과 자주 묻는 질문.</h2>
           </div>
         </div>
@@ -658,6 +590,8 @@
               <div><dt>운영체제</dt><dd>Windows 10 · 11 (64비트)</dd></div>
               <div><dt>3D 파일</dt><dd>STEP · IGES · BREP · STL <small>.step .stp .iges .igs .brep .stl</small></dd></div>
               <div><dt>2D 파일</dt><dd>DXF · DWG <small>DWG는 DXF로 변환해 열고, 저장은 DXF로 합니다</small></dd></div>
+              <div><dt>AI 연동</dt><dd>MCP 서버 기본 포함 <small>Claude Code · Codex 등 · 같은 PC 사용자 전용</small></dd></div>
+              <div><dt>모바일</dt><dd>Android 8.0 이상 (64비트) <small>별도 앱·라이선스 · 태블릿 화면 최적화</small></dd></div>
               <div><dt>화면 언어</dt><dd>한국어 · English</dd></div>
               <div><dt>라이선스</dt><dd>PC 1대 · 영구 라이선스 <small>신청한 기기에 귀속 · 기기를 바꾸면 다시 구매</small></dd></div>
               <div><dt>업데이트</dt><dd>자동 업데이트</dd></div>
@@ -667,15 +601,9 @@
             <h3>자주 묻는 질문</h3>
             <div class="faq-items">
               <details open>
-                <summary>어떤 파일을 열 수 있나요?</summary>
+                <summary>어떤 파일을 열 수 있나요? STEP과 STP는 다른가요?</summary>
                 <div class="faq-answer">
-                  <p>3D 모델은 STEP 파일(.step, .stp — 스텝 파일, STP 파일이라고도 합니다)과 IGES(.iges, .igs), BREP, STL 파일을, 2D 도면은 DXF와 DWG 파일을 엽니다. DWG 도면은 DXF로 변환해서 열고, 고친 내용은 DXF로 저장합니다.</p>
-                </div>
-              </details>
-              <details>
-                <summary>STEP 파일과 STP 파일은 다른가요?</summary>
-                <div class="faq-answer">
-                  <p>같은 형식입니다. STEP은 설계 프로그램 종류와 관계없이 3D 모델을 주고받으려고 만든 표준 형식(ISO 10303)이고, 파일 확장자가 .step 또는 .stp입니다. AEYES 3D Viewer는 두 확장자를 모두 엽니다.</p>
+                  <p>3D 모델은 STEP(.step, .stp), IGES(.iges, .igs), BREP, STL 파일을, 2D 도면은 DXF와 DWG 파일을 엽니다. STEP과 STP는 같은 국제 표준 형식(ISO 10303)의 확장자 차이이며 두 확장자를 모두 엽니다. DWG 도면은 DXF로 변환해서 열고, 고친 내용은 DXF로 저장합니다.</p>
                 </div>
               </details>
               <details>
@@ -685,39 +613,15 @@
                 </div>
               </details>
               <details>
-                <summary>STEP 파일에서 치수를 잴 수 있나요?</summary>
+                <summary>Claude Code나 Codex 같은 AI 도구로 어디까지 할 수 있나요?</summary>
                 <div class="faq-answer">
-                  <p>네. 측정 도구에서 면이나 모서리를 클릭하면 지름·반지름·면적·둘레가 표시되고, 두 요소를 고르면 그 사이의 거리도 함께 표시됩니다. DXF·DWG 도면에서도 거리와 각도를 잴 수 있습니다.</p>
+                  <p>1.4.9 버전부터 앱과 함께 설치되는 MCP 서버(aeyes-viewer-mcp.exe)를 한 번 등록하면, 파일 열기·보기 방향·부품 숨기기·단면도·분해도·화면 캡처·물성치와 바운딩 박스 계산을 말로 요청할 수 있습니다. 같은 PC의 같은 Windows 사용자만 연결할 수 있고, 라이선스는 앱과 똑같이 적용됩니다. 등록 방법은 <a class="text-link" href="#ai">AI 연동</a>에 있습니다.</p>
                 </div>
               </details>
               <details>
-                <summary>선택한 부품만 STEP으로 내보낼 수 있나요?</summary>
+                <summary>체험판과 정식판의 차이, 그리고 업데이트는 어떻게 되나요?</summary>
                 <div class="faq-answer">
-                  <p>네. 내보내지 않을 부품을 숨기거나 남길 부품만 분리한 뒤, STEP 내보내기에서 ‘표시된 부품·면만 내보내기’를 고르면 보이는 부품만 파일에 담깁니다.</p>
-                </div>
-              </details>
-              <details>
-                <summary>여러 STEP 파일을 하나로 합칠 수 있나요?</summary>
-                <div class="faq-answer">
-                  <p>네. 열어 둔 STEP 모델에 ‘STEP 삽입’으로 다른 STEP 파일을 더한 뒤 저장하면 한 파일로 합쳐집니다(STEP 병합). 삽입한 파일은 원래 좌표 그대로 놓이므로, 좌표계가 서로 맞춰진 파일을 합칠 때 쓰세요.</p>
-                </div>
-              </details>
-              <details>
-                <summary>Claude Code나 Codex 같은 AI 도구로 뷰어를 다룰 수 있나요?</summary>
-                <div class="faq-answer">
-                  <p>네. 1.4.9 버전부터 앱과 함께 설치되는 MCP 서버(aeyes-viewer-mcp.exe)를 AI 도구에 한 번 등록하면, 파일 열기·보기 방향·단면도·분해도·화면 캡처·물성치 계산을 말로 요청할 수 있습니다. 같은 PC의 같은 Windows 사용자만 연결할 수 있고, 라이선스는 앱과 똑같이 적용됩니다. 등록 방법은 <a class="text-link" href="#ai">AI 연동</a>에 있습니다.</p>
-                </div>
-              </details>
-              <details>
-                <summary>가격은 얼마인가요?</summary>
-                <div class="faq-answer">
-                  <p>영구 라이선스는 PC 1대에 300,000원(부가세 별도)입니다. 출시 프로모션 가격이며, 프로모션 기간이 끝나면 오를 수 있습니다. 구매 전에 14일 동안 무료로 써 볼 수 있습니다.</p>
-                </div>
-              </details>
-              <details>
-                <summary>체험판과 정식판은 무엇이 다른가요?</summary>
-                <div class="faq-answer">
-                  <p>기능은 같습니다. 체험은 PC 1대당 한 번, 14일 동안 쓸 수 있고, 그 뒤에는 라이선스가 필요합니다. 프로그램을 지우고 다시 설치해도 체험 기간은 다시 시작되지 않습니다.</p>
+                  <p>기능은 같습니다. 체험은 PC 1대당 한 번, 14일 동안 쓸 수 있고 프로그램을 지우고 다시 설치해도 체험 기간은 다시 시작되지 않습니다. 앱이 작업하는 동안 새 버전을 내려받아 다시 시작할 때 자동 적용하며, 영구 라이선스는 이렇게 추가되는 기능을 계속 받습니다.</p>
                 </div>
               </details>
               <details>
@@ -741,15 +645,9 @@
                 </div>
               </details>
               <details>
-                <summary>업데이트는 어떻게 받나요?</summary>
-                <div class="faq-answer">
-                  <p>앱이 작업하는 동안 새 버전을 내려받고, 다시 시작할 때 적용합니다. 영구 라이선스는 이렇게 추가되는 기능을 계속 받습니다.</p>
-                </div>
-              </details>
-              <details>
                 <summary>설치할 때 Windows 확인 창이 뜨는데 괜찮나요?</summary>
                 <div class="faq-answer">
-                  <p>설치 파일에 아직 코드 서명이 없어서 Windows가 확인 창을 띄울 수 있습니다. 이 페이지의 다운로드 버튼으로 받은 파일인지 확인하세요. 파일의 SHA-256 값을 다운로드 항목에 적힌 값과 비교하면 파일이 바뀌지 않았는지 확인할 수 있습니다. 확인 방법은 다운로드 항목에 적어 두었습니다.</p>
+                  <p>설치 파일에 아직 코드 서명이 없어서 Windows가 확인 창을 띄울 수 있습니다. 이 페이지의 다운로드 버튼으로 받은 파일인지 확인하고, <a class="text-link" href="#download">다운로드</a> 항목의 SHA-256 값과 비교해 파일이 바뀌지 않았는지 확인한 뒤 진행하세요.</p>
                 </div>
               </details>
             </div>

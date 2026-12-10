@@ -303,7 +303,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   align-items: center;
   gap: 10px 16px;
 }
-.facts-label { color: var(--muted); font-size: 13px; font-weight: 650; white-space: nowrap; }
+.facts-label { min-inline-size: 3.8em; color: var(--muted); font-size: 13px; font-weight: 650; white-space: nowrap; }
 .hero-visual { position: relative; min-inline-size: 0; }
 .app-shot { position: relative; background: #fff; border: 1px solid #d5dae2; box-shadow: 0 28px 60px -32px rgb(17 29 56 / .38); }
 .app-shot::before, .app-shot::after { content: ""; position: absolute; inline-size: 38px; block-size: 22px; pointer-events: none; }
@@ -382,11 +382,11 @@ h2 { font-size: clamp(28px, 2.95vw, 40px); font-weight: 680; line-height: 1.3; l
 .feature-copy > p:not(.feature-label) { max-inline-size: 31em; color: var(--body); font-size: 16.5px; line-height: 1.75; }
 .feature-copy .tags { margin-block-start: 22px; }
 .frame { background: #fff; border: 1px solid #d5dae2; }
-.frame > img { inline-size: 100%; }
+.frame img { inline-size: 100%; }
 .media-stage { padding: clamp(14px, 2.2vw, 30px); background: var(--navy); }
 .media-stage .frame { border-color: transparent; }
 
-/* 05 AI 연동: 등록 명령과 프롬프트 예시 */
+/* 02 AI 연동: 등록 명령과 프롬프트 예시 */
 .mcp-setup { display: grid; gap: 18px; padding: clamp(18px, 2.4vw, 30px); }
 .mcp-label { color: var(--muted); font-size: 13px; font-weight: 700; line-height: 1.4; letter-spacing: .02em; }
 .mcp-command code { display: block; margin-block-start: 8px; padding: 12px 14px; background: var(--navy); color: #fff; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 13px; line-height: 1.65; overflow-wrap: anywhere; user-select: all; }
@@ -404,7 +404,7 @@ h2 { font-size: clamp(28px, 2.95vw, 40px); font-weight: 680; line-height: 1.3; l
   .prompts { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* 04 도입 전 확인 */
+/* 07 도입 전 확인 */
 .faq-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); align-items: start; gap: clamp(28px, 4.8vw, 76px); }
 .spec-card { padding: clamp(20px, 2.4vw, 32px); border: 1px solid var(--line); background: #fff; }
 .spec-card h3, .faq-list > h3 { font-size: 13px; font-weight: 700; line-height: 1.4; letter-spacing: .02em; color: var(--muted); }
@@ -590,7 +590,7 @@ h2 { font-size: clamp(28px, 2.95vw, 40px); font-weight: 680; line-height: 1.3; l
 .pricing-note { margin-block-start: 16px; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
 
 /* 06 다운로드 */
-.download { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(0, .78fr); align-items: start; gap: clamp(16px, 2vw, 28px); }
+.download { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(0, .78fr); align-items: stretch; gap: clamp(16px, 2vw, 28px); }
 .download-card { padding: clamp(22px, 2.8vw, 38px); border: 1px solid var(--line); background: #fff; }
 .download-card h3 { font-size: clamp(20px, 1.8vw, 24px); font-weight: 680; line-height: 1.4; letter-spacing: -.035em; }
 .download-card > p { margin-block-start: 8px; color: var(--body); font-size: 15.5px; line-height: 1.7; }
@@ -603,9 +603,32 @@ h2 { font-size: clamp(28px, 2.95vw, 40px); font-weight: 680; line-height: 1.3; l
 .download-note { margin-block-start: 16px; color: var(--muted); font-size: 13.5px; line-height: 1.65; }
 .download-note a { color: var(--blue); font-weight: 600; text-underline-offset: 3px; }
 .nowrap { white-space: nowrap; }
-.hash-howto { margin-block-start: 16px; padding: 14px 16px 12px; border: 1px solid var(--line); background: var(--paper); }
-.hash-howto strong { display: block; font-size: 14px; font-weight: 700; letter-spacing: -.01em; }
-.hash-howto ol { list-style: decimal; margin: 8px 0 0; padding-inline-start: 1.35em; color: var(--body); font-size: 14px; line-height: 1.7; }
+.hash-howto { margin-block-start: 16px; border: 1px solid var(--line); background: var(--paper); }
+.hash-howto summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-block-size: 46px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  list-style: none;
+  cursor: pointer;
+}
+.hash-howto summary::-webkit-details-marker { display: none; }
+.hash-howto summary::after {
+  content: "";
+  flex: none;
+  inline-size: 14px;
+  block-size: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23171c29' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M8 2.5v11M2.5 8h11'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform .2s;
+}
+.hash-howto[open] summary::after { transform: rotate(45deg); }
+.hash-howto summary:hover { color: var(--blue); }
+.hash-howto ol { list-style: decimal; margin: 0; padding: 0 16px 14px calc(16px + 1.35em); color: var(--body); font-size: 14px; line-height: 1.7; }
 .hash-howto li + li { margin-block-start: 4px; }
 .hash-howto b { color: var(--ink); font-weight: 700; }
 .hash-howto code { display: block; margin-block: 6px 2px; padding: 9px 11px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 12.5px; line-height: 1.6; overflow-wrap: anywhere; user-select: all; }
