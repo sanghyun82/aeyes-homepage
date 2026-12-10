@@ -386,6 +386,24 @@ h2 { font-size: clamp(28px, 2.95vw, 40px); font-weight: 680; line-height: 1.3; l
 .media-stage { padding: clamp(14px, 2.2vw, 30px); background: var(--navy); }
 .media-stage .frame { border-color: transparent; }
 
+/* 05 AI 연동: 등록 명령과 프롬프트 예시 */
+.mcp-setup { display: grid; gap: 18px; padding: clamp(18px, 2.4vw, 30px); }
+.mcp-label { color: var(--muted); font-size: 13px; font-weight: 700; line-height: 1.4; letter-spacing: .02em; }
+.mcp-command code { display: block; margin-block-start: 8px; padding: 12px 14px; background: var(--navy); color: #fff; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 13px; line-height: 1.65; overflow-wrap: anywhere; user-select: all; }
+.mcp-hint { color: var(--body); font-size: 14px; line-height: 1.7; }
+.prompt-block { padding-block-start: clamp(36px, 4.8vw, 68px); border-block-start: 1px solid var(--line); }
+.prompt-title { font-size: clamp(20px, 1.8vw, 24px); font-weight: 680; line-height: 1.4; letter-spacing: -.035em; }
+.prompts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 18px 0 0; padding: 0; list-style: none; }
+.prompts li { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding: 18px 20px; border: 1px solid var(--line); background: #fff; }
+.prompts p { color: var(--ink); font-size: 16px; font-weight: 550; line-height: 1.65; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.prompts span { color: var(--blue); font-size: 13px; font-weight: 650; line-height: 1.5; }
+@media (max-width: 960px) {
+  .prompts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .prompts { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* 04 도입 전 확인 */
 .faq-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); align-items: start; gap: clamp(28px, 4.8vw, 76px); }
 .spec-card { padding: clamp(20px, 2.4vw, 32px); border: 1px solid var(--line); background: #fff; }
