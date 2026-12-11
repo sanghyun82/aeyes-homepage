@@ -7,11 +7,11 @@
     <title>주식회사 에이아이즈 | 로봇 시스템 설계·개발</title>
     <meta
       name="description"
-      content="에이아이즈는 로봇과 자동화 장비를 개발합니다. 기구·PCB 설계, 임베디드, 자율주행, 비전·제어 소프트웨어 개발."
+      content="에이아이즈는 로봇·자동화 장비와 산업용 소프트웨어(AEYES 3D Viewer 3D CAD 뷰어, 단차 검사·측정 프로그램)를 개발합니다. 기구·PCB 설계, 임베디드, 자율주행, 비전·제어 소프트웨어 개발."
     />
     <meta
       name="keywords"
-      content="에이아이즈, AEYES, 로봇 시스템 설계, 자율주행, 비전 검사, 제어 소프트웨어, ROS2, AGV, AMR, 모션 제어, CAN 통신, PCB 설계, 임베디드, 펌웨어"
+      content="에이아이즈, AEYES, AEYES 3D Viewer, 3D CAD 뷰어, STEP 뷰어, 단차 검사 소프트웨어, 로봇 시스템 설계, 자율주행, 비전 검사, 제어 소프트웨어, ROS2, AGV, AMR, 모션 제어, CAN 통신, PCB 설계, 임베디드, 펌웨어"
     />
     <meta name="theme-color" content="#184ee4" />
     <link rel="canonical" href="https://www.aeyes.co.kr/" />
@@ -73,6 +73,30 @@
         "sameAs": [
           "https://blog.naver.com/aeyes_dev",
           "https://www.youtube.com/@%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%EC%97%90%EC%9D%B4%EC%95%84%EC%9D%B4%EC%A6%88"
+        ],
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "SoftwareApplication",
+              "@id": "https://www.aeyes.co.kr/products/3d-viewer/#software",
+              "name": "AEYES 3D Viewer",
+              "applicationCategory": "DesignApplication",
+              "operatingSystem": "Windows 10 (x64), Windows 11 (x64), Android 8.0+",
+              "url": "https://www.aeyes.co.kr/products/3d-viewer/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "SoftwareApplication",
+              "@id": "https://www.aeyes.co.kr/products/step-height-measurement/#software",
+              "name": "AEYES 단차 검사·단차 측정 소프트웨어",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Windows 10 (x64), Windows 11 (x64)",
+              "url": "https://www.aeyes.co.kr/products/step-height-measurement/"
+            }
+          }
         ]
       }
     </script>
@@ -128,6 +152,7 @@
         <nav class="desktop-nav" aria-label="주 메뉴">
           <a href="#projects">프로젝트</a>
           <a href="#services">개발 분야</a>
+          <a href="#products">제품</a>
           <a href="#about">회사 소개</a>
         </nav>
         <a class="header-contact" href="#contact"
@@ -144,7 +169,8 @@
       </div>
       <nav id="mobile-nav" class="mobile-nav" aria-label="모바일 메뉴" hidden>
         <a href="#projects">프로젝트</a><a href="#services">개발 분야</a
-        ><a href="#about">회사 소개</a><a href="#contact">개발 문의 ↗</a>
+        ><a href="#products">제품</a><a href="#about">회사 소개</a
+        ><a href="#contact">개발 문의 ↗</a>
       </nav>
     </header>
 
@@ -721,13 +747,107 @@
       </section>
 
       <section
+        id="products"
+        class="products section-pad"
+        aria-labelledby="products-title"
+      >
+        <div class="shell">
+          <div class="section-top">
+            <div>
+              <p class="eyebrow">03 / PRODUCTS</p>
+              <h2 id="products-title">소프트웨어 제품</h2>
+            </div>
+            <p class="section-note">
+              설계 검토와 품질 검사 현장에서 바로 쓰는 자체 개발 소프트웨어입니다.
+            </p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <a
+                class="product-image"
+                href="/products/3d-viewer/"
+                aria-label="AEYES 3D Viewer 제품 페이지 보기"
+              >
+                <img
+                  src="products/3d-viewer/assets/viewer-main.webp"
+                  alt="AEYES 3D Viewer에서 STEP 조립품 파일을 연 3D CAD 뷰어 화면"
+                  width="1598"
+                  height="938"
+                  loading="lazy"
+                /><span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="product-body">
+                <p class="product-kicker">WINDOWS · ANDROID · AI 연동</p>
+                <h3>
+                  <a href="/products/3d-viewer/"
+                    >AEYES 3D Viewer ·
+                    <span class="nowrap">STEP·STP 3D CAD 뷰어</span></a
+                  >
+                </h3>
+                <p>
+                  설계 프로그램 없이 STEP(STP)·IGES·STL 모델과 DXF·DWG 도면을
+                  바로 열고, 치수 측정·단면도·렌더링·부품 추출부터 Claude
+                  Code·Codex·Antigravity AI 연동(MCP)까지 지원합니다.
+                </p>
+                <ul class="project-facts" aria-label="주요 기능">
+                  <li>STEP · IGES · STL · DXF · DWG</li>
+                  <li>MCP 서버 AI 연동</li>
+                  <li>14일 무료 체험</li>
+                </ul>
+                <a class="product-link" href="/products/3d-viewer/"
+                  >제품 소개 · 체험판 다운로드
+                  <span aria-hidden="true">→</span></a
+                >
+              </div>
+            </article>
+            <article class="product-card">
+              <a
+                class="product-image"
+                href="/products/step-height-measurement/"
+                aria-label="단차 검사·측정 소프트웨어 제품 페이지 보기"
+              >
+                <img
+                  src="products/step-height-measurement/assets/panel-seam-capture-concept.webp"
+                  alt="미쓰도요 디지매틱 인디케이터와 무선 리모컨으로 판재 단차를 측정하는 모습"
+                  width="1440"
+                  height="960"
+                  loading="lazy"
+                /><span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="product-body">
+                <p class="product-kicker">WINDOWS · 품질 검사 · 계측</p>
+                <h3>
+                  <a href="/products/step-height-measurement/"
+                    >단차 검사·단차 측정 소프트웨어</a
+                  >
+                </h3>
+                <p>
+                  미쓰도요 디지매틱 인디케이터 측정값을 무선 리모컨으로 수집해
+                  공차(OK·NG)를 판정하고, USB 웹캠 위치 사진과 함께 PDF·엑셀
+                  검사 보고서로 내보냅니다.
+                </p>
+                <ul class="project-facts" aria-label="주요 기능">
+                  <li>미쓰도요 543-700 연동</li>
+                  <li>USB 웹캠 위치 증빙</li>
+                  <li>PDF · 엑셀 보고서</li>
+                </ul>
+                <a class="product-link" href="/products/step-height-measurement/"
+                  >제품 소개 · 도입 안내 <span aria-hidden="true">→</span></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
         id="about"
         class="company section-pad"
         aria-labelledby="company-title"
       >
         <div class="shell company-grid">
           <div>
-            <p class="eyebrow">03 / ABOUT AEYES</p>
+            <p class="eyebrow">04 / ABOUT AEYES</p>
             <h2 id="company-title">주식회사 에이아이즈</h2>
             <p class="company-description">
               로봇과 자동화 장비를 개발합니다.<br />대전에서 연구하고, 울산에서
@@ -823,7 +943,7 @@
         ><a class="footer-privacy" href="/privacy/">개인정보처리방침</a
         ><a href="/eula/">사용권 계약</a
         ><a href="/products/step-height-measurement/">단차 검사·측정 소프트웨어</a
-        ><a href="/products/3d-viewer/">3D CAD 뷰어</a
+        ><a href="/products/3d-viewer/">AEYES 3D Viewer</a
         ><a
           href="https://blog.naver.com/aeyes_dev"
           target="_blank"
