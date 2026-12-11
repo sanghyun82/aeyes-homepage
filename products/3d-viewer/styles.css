@@ -364,6 +364,27 @@ h2 { font-size: clamp(28px, 2.95vw, 40px); font-weight: 680; line-height: 1.3; l
 .section-top h2 { margin-block-start: 14px; }
 .section-note { flex: 0 1 27em; padding-block-end: 6px; color: var(--muted); font-size: 15px; line-height: 1.7; }
 
+/* 04 렌더링: 렌더 이미지의 배경색과 이어지는 어두운 구획 */
+.section-render { background: #2b2b2d; color: #f3f4f6; }
+.section-render .eyebrow { color: #a3a8b2; }
+.section-render .section-note { color: #b9bec8; }
+.render-shot a { display: block; }
+.render-shot img { inline-size: 100%; block-size: auto; }
+.render-shot .media-caption { color: #a3a8b2; }
+.render-shot .text-link { color: #b7caff; }
+.render-shot .text-link:hover { color: #fff; }
+.render-points { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: clamp(26px, 3vw, 40px) 0 0; padding: 0; list-style: none; }
+.render-points li { padding: 18px 20px; border: 1px solid #45474d; background: rgb(255 255 255 / .03); }
+.render-points strong { display: block; font-size: 17px; font-weight: 680; line-height: 1.4; letter-spacing: -.03em; }
+.render-points span { display: block; margin-block-start: 8px; color: #b9bec8; font-size: 14.5px; line-height: 1.7; }
+.prompts li.is-wide { grid-column: 1 / -1; }
+@media (max-width: 960px) {
+  .render-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .render-points { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* 03 기능 상세 */
 .feature-row {
   display: grid;
