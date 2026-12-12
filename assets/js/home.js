@@ -91,7 +91,7 @@ const desktop = matchMedia('(min-width:761px)');
 desktop.addEventListener?.('change', () => { if (desktop.matches) menu(false); });
 const dialog=$('dialog');
 function mail(name=''){
- $('#mail').href='mailto:shjoo@aeyes.co.kr?subject='+encodeURIComponent('[개발 문의] '+name)+'&body='+encodeURIComponent('안녕하세요. 에이아이즈에 개발을 문의드립니다.\n\n'+(name?'참고 프로젝트 — '+name+'\n':'')+'회사명과 담당자\n\n필요한 장비와 사용 환경\n\n원하는 기능과 성능\n\n희망 일정\n\n회신 연락처\n');
+ $('#mail').href='mailto:sales@aeyes.co.kr?subject='+encodeURIComponent('[개발 문의] '+name)+'&body='+encodeURIComponent('안녕하세요. 에이아이즈에 개발을 문의드립니다.\n\n'+(name?'참고 프로젝트 — '+name+'\n':'')+'회사명과 담당자\n\n필요한 장비와 사용 환경\n\n원하는 기능과 성능\n\n희망 일정\n\n회신 연락처\n');
 }
 mail();
 document.querySelectorAll('[data-id]').forEach(b=>b.onclick=event=>{
@@ -128,7 +128,7 @@ dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 document.querySelectorAll('a[href="#contact"]:not(#ask)').forEach(a=>a.onclick=()=>mail());
 $('#copy').hidden=false;
 $('#copy').onclick=async()=>{
- try{await navigator.clipboard.writeText('shjoo@aeyes.co.kr');$('#copy').textContent='복사했습니다'}
+ try{await navigator.clipboard.writeText('sales@aeyes.co.kr');$('#copy').textContent='복사했습니다'}
  catch{const r=document.createRange();r.selectNodeContents($('.email'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);$('#copy').textContent='선택된 주소를 복사해 주세요'}
  setTimeout(()=>$('#copy').textContent='이메일 주소 복사',3000)
 };
