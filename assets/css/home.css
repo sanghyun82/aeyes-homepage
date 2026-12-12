@@ -400,6 +400,7 @@ details[open]>summary .closed-label,
 #screen .poster{display:block;width:100%;height:100%;position:relative}
 #screen .poster img{display:block;width:100%;height:100%;object-fit:contain}
 #screen .poster span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#154cea;color:white;border-radius:6px;padding:14px 18px;font-size:15px;white-space:nowrap}
+#screen .poster.diagram span{top:auto;bottom:3%;transform:translateX(-50%);padding:clamp(4px,1.4vw,11px) 16px;font-size:clamp(12px,2.3vw,15px)}
 @media(min-width:761px){
  @supports(grid-template-rows:subgrid){
   .step{grid-row:span 3;grid-template-rows:subgrid}
