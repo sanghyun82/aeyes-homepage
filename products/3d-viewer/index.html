@@ -61,18 +61,34 @@
       "여러 STEP 파일 합치기",
       "쉘 분해: 바디를 면 단위로 나눠 숨기고 서피스로 내보내기"
     ],
-    "offers": {
-      "@type": "Offer",
-      "price": "300000",
-      "priceCurrency": "KRW",
-      "availability": "https://schema.org/InStock",
-      "priceSpecification": {
-        "@type": "UnitPriceSpecification",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Windows용 영구 라이선스",
         "price": "300000",
         "priceCurrency": "KRW",
-        "valueAddedTaxIncluded": false
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "300000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": false
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Android용 영구 라이선스",
+        "price": "300000",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "300000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": false
+        }
       }
-    },
+    ],
     "publisher": {
       "@type": "Organization",
       "name": "주식회사 에이아이즈",
@@ -233,7 +249,7 @@
               <a class="button button-primary" href="#download">14일 체험판 다운로드 <span class="arrow" aria-hidden="true">↓</span></a>
               <a class="button button-outline" href="#ai">AI 연동 보기 <span class="arrow" aria-hidden="true">↓</span></a>
             </div>
-            <p class="hero-meta">Windows 10 · 11 (64비트) · 버전 1.4.11 · 영구 라이선스 300,000원(부가세 별도) · Android 별도 제공</p>
+            <p class="hero-meta">Windows 10 · 11 (64비트) · 버전 1.4.11 · 영구 라이선스 Windows·Android 각각 300,000원(부가세 별도)</p>
           </div>
           <div class="hero-side">
             <div class="hero-facts">
@@ -578,11 +594,11 @@
             <p class="eyebrow">06 / PRICING</p>
             <h2 id="pricing-title">14일 무료 체험 후, 한 번만 구매합니다.</h2>
           </div>
-          <p class="section-note">14일 동안 정식판과 같은 기능을 써 본 뒤, 앱 안에서 라이선스를 신청합니다.</p>
+          <p class="section-note">Windows용은 14일 동안 정식판과 같은 기능을 써 본 뒤 구매할 수 있습니다. 라이선스는 앱 안에서 신청합니다.</p>
         </div>
         <div class="pricing">
           <div class="plan">
-            <div class="plan-head"><span class="plan-name">무료 체험</span></div>
+            <div class="plan-head"><span class="plan-name">무료 체험 · Windows용</span></div>
             <p class="plan-price">14일<small>무료</small></p>
             <p class="plan-note">설치하고 이메일을 확인하면 바로 시작합니다.</p>
             <ul class="plan-list" role="list">
@@ -597,16 +613,16 @@
           <div class="plan plan-featured">
             <div class="plan-head"><span class="plan-name">영구 라이선스</span><span class="promo-badge">출시 프로모션 가격</span></div>
             <p class="plan-price">300,000원<small>부가세 별도</small></p>
-            <p class="plan-note">부가세 포함 330,000원. 프로모션 기간이 끝나면 가격이 오를 수 있습니다.</p>
+            <p class="plan-note">Windows용과 Android용의 가격이 같으며, 라이선스는 따로 구매합니다. 부가세 포함 330,000원. 프로모션 기간이 끝나면 가격이 오를 수 있습니다.</p>
             <ul class="plan-list" role="list">
-              <li>PC 1대에서 기간 제한 없이 사용</li>
+              <li>PC 또는 Android 기기 1대에서 기간 제한 없이 사용</li>
               <li>새 기능이 추가되면 자동 업데이트로 계속 받습니다</li>
-              <li>신청한 PC 1대에 귀속되며, 같은 PC에는 다시 설치할 수 있습니다</li>
+              <li>신청한 기기 1대에 귀속되며, 같은 기기에는 다시 설치할 수 있습니다</li>
               <li>한 번 온라인 확인을 받으면 14일 동안 오프라인 사용</li>
             </ul>
             <div class="plan-foot">
               <a class="button button-light" href="mailto:sales@aeyes.co.kr?subject=AEYES%203D%20Viewer%20%EA%B5%AC%EB%A7%A4%20%EB%AC%B8%EC%9D%98">구매 문의 <span class="arrow" aria-hidden="true">→</span></a>
-              <p>구매는 앱의 파일 메뉴 → 라이선스에서 신청하면, 결제 확인 후 승인됩니다.</p>
+              <p>Windows 앱은 파일 메뉴 → 라이선스, Android 앱은 오른쪽 위 메뉴 → Android 라이선스에서 신청하면, 결제 확인 후 승인됩니다.</p>
             </div>
           </div>
         </div>
@@ -652,7 +668,7 @@
           </div>
           <div class="download-card">
             <h3>Android 태블릿 · 폰</h3>
-            <p>Android 태블릿과 폰에서도 AEYES 3D Viewer를 쓸 수 있습니다. 태블릿 화면에 최적화되어 있으며, 라이선스는 Windows 판과 별도이고 DWG 열기·AI 연동 등 일부 기능이 다릅니다.</p>
+            <p>Android 태블릿과 폰에서도 AEYES 3D Viewer를 쓸 수 있습니다. 태블릿 화면에 최적화되어 있으며, 라이선스는 Windows 판과 별도(영구 300,000원, 부가세 별도)이고 DWG 열기·AI 연동 등 일부 기능이 다릅니다.</p>
             <a class="button button-outline" href="https://github.com/sanghyun82/aeyes3dviewer-android-releases/releases/download/android-v1.6.2-15/AEYES-3D-Viewer-android-stable-15.apk" rel="noopener">APK 다운로드 (63MB) <span class="arrow" aria-hidden="true">↓</span></a>
             <dl class="file-facts">
               <div><dt>버전</dt><dd>1.6.2</dd></div>
