@@ -14,10 +14,11 @@ const projects = {
     video: "owjjG-0rWYw",
   },
   motion: {
-    title: "2축 로보틱헤드",
+    category: "모션 제어 분야 프로젝트 진행 예",
+    title: "초정밀 2축 로보틱 헤드",
     description:
-      "CAN 통신으로 두 구동축의 위치와 속도를 동기 제어합니다. CSP·CSV 프로파일을 구현하고 팬·틸트 기구에 적용했습니다.",
-    spec: "4kHz 동기 제어 · 0.001° 반복정밀도 · 페이로드 15kg",
+      "팬·틸트 기구와 제어 보드를 직접 제작했습니다. 회로 설계와 PCB 아트워크부터 펌웨어 개발, PC 통신 연동까지 맡았습니다. CAN 통신과 CSP·CSV 프로파일을 적용한 제어 알고리즘으로 두 축의 위치와 속도를 초당 4,000번 동기 제어합니다.\n\n헤드에 카메라를 장착하고 20 m 떨어진 정밀 캘리브레이션 타깃을 촬영했습니다. 팬·틸트를 반복 구동한 뒤 같은 방향으로 돌아올 때마다 영상 속 타깃의 위치를 측정했습니다. 이 위치 편차를 통계적으로 분석해 반복정밀도를 평가했습니다.",
+    spec: "반복정밀도 0.001° · 4,000 Hz 동기 제어 · 페이로드 15 kg",
     video: "HeD9CaVdBus",
     blog: "https://blog.naver.com/aeyes_dev/224412347992",
   },
@@ -55,98 +56,79 @@ const projects = {
     video: "ii25sTff9G8",
   },
 };
-const dialog = document.querySelector("#project-dialog");
-const container = document.querySelector("#video-container");
-document.querySelectorAll("[data-project]").forEach((button) =>
-  button.addEventListener("click", () => {
-    const project = projects[button.dataset.project];
-    document.querySelector("#dialog-title").textContent = project.title;
-    document.querySelector("#dialog-description").textContent =
-      project.description;
-    document.querySelector("#dialog-spec").textContent = project.spec;
-    document.querySelector("#youtube-link").href =
-      `https://www.youtube.com/watch?v=${project.video}`;
-    const technicalLink = document.querySelector("#technical-link");
-    technicalLink.hidden = !project.blog;
-    if (project.blog) technicalLink.href = project.blog;
-    else technicalLink.removeAttribute("href");
-    const iframe = document.createElement("iframe");
-    iframe.src = `https://www.youtube-nocookie.com/embed/${project.video}?rel=0`;
-    iframe.title = `${project.title} 프로젝트 영상`;
-    iframe.allow =
-      "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-    iframe.allowFullscreen = true;
-    iframe.referrerPolicy = "strict-origin-when-cross-origin";
-    container.replaceChildren(iframe);
-    document.body.classList.add("modal-open");
-    dialog.showModal();
-  }),
-);
-document
-  .querySelector("#close-dialog")
-  .addEventListener("click", () => dialog.close());
-dialog.addEventListener("click", (event) => {
-  const r = dialog.getBoundingClientRect();
-  if (
-    event.clientX < r.left ||
-    event.clientX > r.right ||
-    event.clientY < r.top ||
-    event.clientY > r.bottom
-  )
-    dialog.close();
-});
-dialog.addEventListener("close", () => {
-  container.replaceChildren();
-  document.body.classList.remove("modal-open");
-});
-const more = document.querySelector("#more-projects");
-more.addEventListener("click", () => {
-  const expanded = more.getAttribute("aria-expanded") === "true";
-  document
-    .querySelectorAll(".extra-project")
-    .forEach((card) => (card.hidden = expanded));
-  more.setAttribute("aria-expanded", String(!expanded));
-  more.firstElementChild.textContent = expanded ? "프로젝트 더 보기" : "접기";
-  more.lastElementChild.textContent = expanded ? "＋" : "−";
-  if (expanded)
-    document.querySelector("#projects").scrollIntoView({
-      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? "instant"
-        : "smooth",
-    });
-});
-const menuButton = document.querySelector(".menu-button");
-const mobileNav = document.querySelector("#mobile-nav");
-function closeMenu() {
-  mobileNav.hidden = true;
-  menuButton.setAttribute("aria-expanded", "false");
-  menuButton.setAttribute("aria-label", "메뉴 열기");
+
+const $=s=>document.querySelector(s);
+$('#year').textContent=new Date().getFullYear();
+// Native <details> handles interaction and keyboard support, even without scripts.
+// Keep the selected control and its content together when near the viewport edge.
+const folds = document.querySelectorAll('.fold');
+for (const fold of folds) {
+ fold.addEventListener('toggle', () => {
+  if (!fold.open) return;
+  for (const other of folds) if (other !== fold && other.open) other.open = false;
+  requestAnimationFrame(() => {
+   if (!fold.open) return;
+   const top = $('header').offsetHeight + 12;
+   const rect = fold.getBoundingClientRect();
+   const bottomOverflow = rect.bottom + 14 - innerHeight;
+   if (rect.top < top || bottomOverflow > 0) {
+    const delta = Math.min(rect.top - top, Math.max(0, bottomOverflow));
+    window.scrollBy({top:delta, behavior:'instant'});
+   }
+  });
+ });
 }
-menuButton.addEventListener("click", () => {
-  const expanded = menuButton.getAttribute("aria-expanded") === "true";
-  mobileNav.hidden = expanded;
-  menuButton.setAttribute("aria-expanded", String(!expanded));
-  menuButton.setAttribute("aria-label", expanded ? "메뉴 열기" : "메뉴 닫기");
+function menu(state){
+ $('#nav').classList.toggle('show',state);
+ $('#menu').setAttribute('aria-expanded',String(state));
+ $('#menu').setAttribute('aria-label',state?'메뉴 닫기':'메뉴 열기');
+}
+$('#menu').hidden=false;
+$('#menu').onclick=()=>menu(!$('#nav').classList.contains('show'));
+document.addEventListener('click',e=>{if(!e.target.closest('#menu'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#nav').classList.contains('show')){menu(false);$('#menu').focus()}});
+const desktop = matchMedia('(min-width:761px)');
+desktop.addEventListener?.('change', () => { if (desktop.matches) menu(false); });
+const dialog=$('dialog');
+function mail(name=''){
+ $('#mail').href='mailto:shjoo@aeyes.co.kr?subject='+encodeURIComponent('[개발 문의] '+name)+'&body='+encodeURIComponent('안녕하세요. 에이아이즈에 개발을 문의드립니다.\n\n'+(name?'참고 프로젝트 — '+name+'\n':'')+'회사명과 담당자\n\n필요한 장비와 사용 환경\n\n원하는 기능과 성능\n\n희망 일정\n\n회신 연락처\n');
+}
+mail();
+document.querySelectorAll('[data-id]').forEach(b=>b.onclick=event=>{
+ if(!dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+ event.preventDefault();
+ const p=projects[b.dataset.id];
+ $('#analysis-block').hidden=b.dataset.id!=='motion';
+ $('#category').hidden=!p.category;
+ $('#category').textContent=p.category || '';
+ $('#title').textContent=p.title;
+ $('#desc').textContent=p.description;
+ $('#data').textContent=p.spec;
+ $('#youtube').href='https://www.youtube.com/watch?v='+p.video;
+ $('#log').hidden=!p.blog;
+ if(p.blog)$('#log').href=p.blog;
+ $('#ask').onclick=()=>{dialog.close();mail(p.title)};
+ const link=document.createElement('a');
+ link.href=b.href;
+ link.target='_blank';
+ link.rel='noopener';
+ link.className='poster';
+ const photo=document.createElement('img');
+ photo.alt='';
+ photo.src=b.querySelector('img')?.src || 'assets/images/project-motion-head-1280.webp';
+ const caption=document.createElement('span');
+ caption.textContent='▶　YouTube에서 영상 재생';
+ link.append(photo,caption);
+ $('#screen').replaceChildren(link);
+ dialog.showModal();
+ dialog.scrollTop=0;
 });
-mobileNav
-  .querySelectorAll("a")
-  .forEach((link) => link.addEventListener("click", closeMenu));
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") closeMenu();
-});
-matchMedia("(min-width: 761px)").addEventListener("change", (event) => {
-  if (event.matches) closeMenu();
-});
-let copyTimer;
-document.querySelector("#copy-email").addEventListener("click", async () => {
-  const status = document.querySelector("#copy-status");
-  try {
-    await navigator.clipboard.writeText("shjoo@aeyes.co.kr");
-    status.textContent = "복사했습니다.";
-  } catch {
-    status.textContent = "shjoo@aeyes.co.kr";
-  }
-  clearTimeout(copyTimer);
-  copyTimer = setTimeout(() => (status.textContent = ""), 3500);
-});
-document.querySelector("#year").textContent = new Date().getFullYear();
+dialog.onclose=()=>$('#screen').replaceChildren();
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+document.querySelectorAll('a[href="#contact"]:not(#ask)').forEach(a=>a.onclick=()=>mail());
+$('#copy').hidden=false;
+$('#copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText('shjoo@aeyes.co.kr');$('#copy').textContent='복사했습니다'}
+ catch{const r=document.createRange();r.selectNodeContents($('.email'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);$('#copy').textContent='선택된 주소를 복사해 주세요'}
+ setTimeout(()=>$('#copy').textContent='이메일 주소 복사',3000)
+};

@@ -4,7 +4,7 @@
     <meta name="naver-site-verification" content="4853e252a194cc9a7e1ae78db80fa63e06075afe" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>주식회사 에이아이즈 | 로봇 시스템 설계·개발</title>
+    <title>에이아이즈 | 로봇 통합 엔지니어링</title>
     <meta
       name="description"
       content="에이아이즈는 로봇·자동화 장비와 산업용 소프트웨어(AEYES 3D Viewer 3D CAD 뷰어, 단차 검사·측정 프로그램)를 개발합니다. 기구·PCB 설계, 임베디드, 자율주행, 비전·제어 소프트웨어 개발."
@@ -18,7 +18,7 @@
     <link rel="icon" href="assets/images/logo.png" type="image/png" />
     <meta
       property="og:title"
-      content="주식회사 에이아이즈 | 로봇 시스템 설계·개발"
+      content="에이아이즈 | 로봇 통합 엔지니어링"
     />
     <meta
       property="og:description"
@@ -36,7 +36,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="주식회사 에이아이즈 | 로봇 시스템 설계·개발"
+      content="에이아이즈 | 로봇 통합 엔지니어링"
     />
     <meta
       name="twitter:description"
@@ -61,12 +61,6 @@
             "@type": "PostalAddress",
             "addressLocality": "대전광역시 유성구",
             "streetAddress": "테크노4로 17, 대덕비즈센터 A717",
-            "addressCountry": "KR"
-          },
-          {
-            "@type": "PostalAddress",
-            "addressLocality": "울산광역시 북구",
-            "streetAddress": "천마1로 35",
             "addressCountry": "KR"
           }
         ],
@@ -131,8 +125,17 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="assets/css/home.css" />
-    <script src="assets/js/home.js" defer></script>
+    <link rel="stylesheet" href="assets/css/home.css?v=7f2786337a" />
+    <script src="assets/js/home.js?v=9e5b488c04" defer></script>
+<noscript><style>
+@media(max-width:760px){
+ :root{--h:104px}
+ .bar{display:grid;grid-template-columns:1fr auto;grid-template-rows:60px 43px}
+ .brand{justify-self:start}
+ #nav{position:static;display:flex;grid-row:2;grid-column:1/-1;justify-content:space-between;gap:0;padding:0;box-shadow:none}
+ #nav a{padding:10px 0;font-size:14px;border:none}
+}
+</style></noscript>
   </head>
   <body>
     <noscript
@@ -143,843 +146,271 @@
         style="display: none; visibility: hidden"
       ></iframe
     ></noscript>
-    <a class="skip-link" href="#main">본문으로 이동</a>
-    <header class="header">
-      <div class="shell header-inner">
-        <a class="brand" href="#" aria-label="AEYES 처음으로"
-          >AEYES<span class="brand-dot"></span
-        ></a>
-        <nav class="desktop-nav" aria-label="주 메뉴">
-          <a href="#projects">프로젝트</a>
-          <a href="#services">개발 분야</a>
-          <a href="#products">제품</a>
-          <a href="#about">회사 소개</a>
-        </nav>
-        <a class="header-contact" href="#contact"
-          >개발 문의 <span aria-hidden="true">↗</span></a
-        >
-        <button
-          class="menu-button"
-          aria-controls="mobile-nav"
-          aria-expanded="false"
-          aria-label="메뉴 열기"
-        >
-          <span></span><span></span>
-        </button>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6.5 4.5a1 1 0 0 1 1.55-.83l12 7.5a1 1 0 0 1 0 1.66l-12 7.5a1 1 0 0 1-1.55-.83Z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+</defs></svg>
+<a href="#main" class="skip">본문으로 이동</a>
+<header><div class="wrap bar"><a class="brand" href="#main" aria-label="에이아이즈 처음으로">AEYES<i></i></a>
+<nav id="nav" aria-label="주 메뉴"><a href="#projects">프로젝트</a><a href="#services">개발 분야</a><a href="#products">제품</a><a href="#about">회사 소개</a></nav>
+<a class="btn dark" href="#contact">개발 문의 <svg class="up"><use href="#arrow"/></svg></a>
+<button id="menu" hidden aria-expanded="false" aria-label="메뉴 열기" aria-controls="nav"><span></span><span></span></button>
+</div></header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<div class="lead">
+<div class="intro">
+<div class="credentials"><div class="tag">ROBOTICS ENGINEERING</div><div class="experience">누적 수행 프로젝트 <strong>약 34건</strong></div></div>
+<h1><em>목표 성능</em>을 실현하는<br>로봇 통합 엔지니어링<span>.</span></h1>
+<p>복잡한 요구사항을 하나씩 검증할 수 있는 과제로 나눕니다. <br>기구·회로·제어를 함께 설계하고 실제 장비로 성능을 확인합니다.</p>
+<div class="actions"><a class="btn primary" href="#motion">문제 해결 과정 보기 <svg class="down"><use href="#arrow"/></svg></a><a class="btn outline" href="#contact">개발 문의 <svg class="up"><use href="#arrow"/></svg></a></div>
+</div>
+<figure>
+<div class="art">
+  <img src="assets/images/head.svg" alt="팬·틸트 기구와 카메라 구조를 선으로 그린 2축 로보틱 헤드 개념도" width="640" height="640" fetchpriority="high">
+  <svg class="notes" viewBox="0 0 840 640" aria-hidden="true">
+    <g fill="none" stroke="#4876c5" stroke-width="1.35">
+      <path d="M224 166 168 110H34"/>
+      <path d="M615 246 686 317H825"/>
+      <path d="M333 469 279 523H124"/>
+    </g>
+    <g fill="#164fee" stroke="#fff" stroke-width="2.5">
+      <circle cx="224" cy="166" r="6.4"/>
+      <circle cx="615" cy="246" r="6.4"/>
+      <circle cx="333" cy="469" r="6.4"/>
+    </g>
+    <g fill="#2d4c7b" stroke="none" font-size="18.5" font-weight="600" letter-spacing="-.45">
+      <text x="34" y="97">위치 편차 측정</text>
+      <text x="825" y="304" text-anchor="end">간섭 검토</text>
+      <text x="124" y="510">2축 동기 제어</text>
+    </g>
+  </svg>
+</div>
+<figcaption>2축 로보틱 헤드 개념도</figcaption>
+</figure>
+</div>
+<article class="motion-case" id="motion" aria-labelledby="motion-heading">
+  <div class="case-header">
+    <div class="case-intro">
+      <div class="tag">OUR APPROACH</div>
+      <h2 id="motion-heading">에이아이즈의 문제 해결 방식</h2>
+    </div>
+    <div class="case-example">
+      <div>
+        <small>모션 제어 분야 프로젝트 진행 예</small>
+        <p>초정밀 2축 로보틱 헤드</p>
       </div>
-      <nav id="mobile-nav" class="mobile-nav" aria-label="모바일 메뉴" hidden>
-        <a href="#projects">프로젝트</a><a href="#services">개발 분야</a
-        ><a href="#products">제품</a><a href="#about">회사 소개</a
-        ><a href="#contact">개발 문의 ↗</a>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="hero shell" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">
-            <span class="square"></span> ROBOTICS ENGINEERING
-          </p>
-          <h1 id="hero-title">
-            로봇 시스템을<br />설계하고 <br /><span>만듭니다.</span>
-          </h1>
-          <p class="hero-description">
-            기구·PCB 설계부터 임베디드,<br />자율주행·비전·제어까지 개발합니다.
-          </p>
-          <a class="button button-primary" href="#projects"
-            >프로젝트 보기 <span aria-hidden="true">↗</span></a
-          >
-        </div>
-        <div class="hero-feature">
-          <div class="hero-photo motion-photo">
-            <img
-              src="assets/images/project-motion-head.jpg"
-              srcset="assets/images/project-motion-head-1280.webp"
-              alt="CAN 동기 제어를 시험 중인 2축 로보틱헤드"
-              width="1280"
-              height="720"
-              fetchpriority="high"
-            />
-            <span class="photo-label">최근 프로젝트 · 모션 제어</span>
-            <button
-              class="play-button"
-              data-project="motion"
-              aria-label="2축 로보틱헤드 영상 보기"
-            >
-              <svg
-                width="19"
-                height="22"
-                viewBox="0 0 19 22"
-                aria-hidden="true"
-              >
-                <path d="M2 1.8 17.2 11 2 20.2Z" fill="currentColor" />
-              </svg>
-            </button>
-          </div>
-          <div class="hero-caption">
-            <div>
-              <span class="caption-label">CAN 기반 2축 동기 제어</span>
-              <p>2축 로보틱헤드</p>
-            </div>
-            <button class="text-link" data-project="motion">
-              영상 보기 <span aria-hidden="true">↗</span>
-            </button>
-          </div>
-          <ul class="hero-facts" aria-label="대표 프로젝트 주요 사양">
-            <li>4 kHz 동기 제어</li>
-            <li>CAN 통신</li>
-            <li>CSP·CSV 프로파일</li>
-          </ul>
-        </div>
-      </section>
-
-      <section
-        id="projects"
-        class="projects section-pad"
-        aria-labelledby="projects-title"
-      >
-        <div class="shell">
-          <div class="section-top">
-            <div>
-              <p class="eyebrow">01 / PROJECTS</p>
-              <h2 id="projects-title">진행한 프로젝트</h2>
-            </div>
-            <p class="section-note">직접 설계하고 개발한 장비입니다.</p>
-          </div>
-          <div id="project-grid" class="project-grid">
-            <article class="project-card">
-              <button
-                class="project-image motion-image"
-                data-project="motion"
-                aria-label="2축 로보틱헤드 영상 보기"
-              >
-                <img
-                  src="assets/images/project-motion-head.jpg"
-                  srcset="assets/images/project-motion-head-1280.webp"
-                  alt="2축 로보틱헤드와 CAN 모터 동기 제어 화면"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                /><span class="card-type">모션 제어</span
-                ><span class="image-arrow" aria-hidden="true">↗</span>
-              </button>
-              <div class="project-text">
-                <h3>
-                  <button data-project="motion">2축 로보틱헤드</button>
-                </h3>
-                <p>CAN 통신으로 두 모터의 위치와 속도를 동기 제어합니다.</p>
-                <ul class="project-facts" aria-label="사례 주요 사양">
-                  <li>4 kHz 동기 제어</li>
-                  <li>반복정밀도 0.001°</li>
-                  <li>페이로드 15 kg</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-card">
-              <button
-                class="project-image"
-                data-project="landing"
-                aria-label="드론 랜딩 패드 영상 보기"
-              >
-                <img
-                  src="assets/images/project-landing-pad.jpg"
-                  srcset="
-                    assets/images/project-landing-pad-480.webp   480w,
-                    assets/images/project-landing-pad-640.webp   640w,
-                    assets/images/project-landing-pad-800.webp   800w,
-                    assets/images/project-landing-pad-1024.webp 1024w,
-                    assets/images/project-landing-pad-1280.webp 1280w
-                  "
-                  sizes="
-                    (max-width: 760px) calc(104vw - 41px),
-                    (max-width: 1400px) 44.5vw,
-                    625px
-                  "
-                  alt="수평 보정 장치 위 드론 랜딩 패드"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                /><span class="card-type">기구·제어</span
-                ><span class="image-arrow" aria-hidden="true">↗</span>
-              </button>
-              <div class="project-text">
-                <h3><button data-project="landing">드론 랜딩 패드</button></h3>
-                <p>차량·선박의 움직임에 맞춰 착륙면의 수평을 보정합니다.</p>
-                <ul class="project-facts" aria-label="사례 주요 사양">
-                  <li>50 kg급 하중</li>
-                  <li>IMU 센싱</li>
-                  <li>실시간 수평 보정</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-card">
-              <button
-                class="project-image"
-                data-project="follow"
-                aria-label="사용자 추종 이동체 영상 보기"
-              >
-                <img
-                  src="assets/images/project-follow-me.jpg"
-                  srcset="
-                    assets/images/project-follow-me-480.webp   480w,
-                    assets/images/project-follow-me-640.webp   640w,
-                    assets/images/project-follow-me-800.webp   800w,
-                    assets/images/project-follow-me-1024.webp 1024w,
-                    assets/images/project-follow-me-1280.webp 1280w
-                  "
-                  sizes="
-                    (max-width: 760px) calc(104vw - 41px),
-                    (max-width: 1400px) 44.5vw,
-                    625px
-                  "
-                  alt="야외에서 사용자 추종 주행을 시험하는 이동체"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                /><span class="card-type">로봇·주행</span
-                ><span class="image-arrow" aria-hidden="true">↗</span>
-              </button>
-              <div class="project-text">
-                <h3>
-                  <button data-project="follow">사용자 추종 이동체</button>
-                </h3>
-                <p>초음파와 LiDAR로 사용자를 따라가고 장애물을 피합니다.</p>
-                <ul class="project-facts" aria-label="사례 주요 사양">
-                  <li>초음파·LiDAR</li>
-                  <li>사용자 추종</li>
-                  <li>장애물 회피</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-card">
-              <button
-                class="project-image"
-                data-project="measurement"
-                aria-label="광학 자세 측정 시스템 영상 보기"
-              >
-                <img
-                  src="assets/images/project-measurement.jpg"
-                  srcset="
-                    assets/images/project-measurement-480.webp   480w,
-                    assets/images/project-measurement-640.webp   640w,
-                    assets/images/project-measurement-800.webp   800w,
-                    assets/images/project-measurement-1024.webp 1024w,
-                    assets/images/project-measurement-1280.webp 1280w
-                  "
-                  sizes="
-                    (max-width: 760px) calc(104vw - 41px),
-                    (max-width: 1400px) 44.5vw,
-                    625px
-                  "
-                  alt="카메라로 마커를 인식해 자세를 측정하는 화면"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                /><span class="card-type">비전·측정</span
-                ><span class="image-arrow" aria-hidden="true">↗</span>
-              </button>
-              <div class="project-text">
-                <h3>
-                  <button data-project="measurement">
-                    광학 자세 측정 시스템
-                  </button>
-                </h3>
-                <p>카메라와 마커를 이용해 대상의 자세를 측정합니다.</p>
-                <ul class="project-facts" aria-label="사례 주요 사양">
-                  <li>측정 거리 10 m</li>
-                  <li>정밀도 0.05°</li>
-                  <li>3자유도 자세 측정</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-card extra-project" hidden>
-              <button
-                class="project-image"
-                data-project="navigation"
-                aria-label="장애물 회피 알고리즘 비교 영상 보기"
-              >
-                <img
-                  src="assets/images/project-navigation.jpg"
-                  srcset="
-                    assets/images/project-navigation-480.webp   480w,
-                    assets/images/project-navigation-640.webp   640w,
-                    assets/images/project-navigation-800.webp   800w,
-                    assets/images/project-navigation-1024.webp 1024w,
-                    assets/images/project-navigation-1280.webp 1280w
-                  "
-                  sizes="
-                    (max-width: 760px) calc(104vw - 41px),
-                    (max-width: 1400px) 44.5vw,
-                    625px
-                  "
-                  alt="ROS2 Nav2 장애물 회피 알고리즘 비교 화면"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                /><span class="card-type">자율주행</span
-                ><span class="image-arrow" aria-hidden="true">↗</span>
-              </button>
-              <div class="project-text">
-                <h3>
-                  <button data-project="navigation">
-                    장애물 회피 알고리즘 비교
-                  </button>
-                </h3>
-                <p>같은 환경에서 다섯 가지 주행 알고리즘을 비교합니다.</p>
-                <ul class="project-facts" aria-label="사례 주요 사양">
-                  <li>알고리즘 5종 비교</li>
-                  <li>ROS2·Nav2</li>
-                  <li>동적 장애물</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-card extra-project" hidden>
-              <button
-                class="project-image"
-                data-project="mecanum"
-                aria-label="실내 자율주행 플랫폼 영상 보기"
-              >
-                <img
-                  src="assets/images/project-mecanum.jpg"
-                  srcset="
-                    assets/images/project-mecanum-480.webp   480w,
-                    assets/images/project-mecanum-640.webp   640w,
-                    assets/images/project-mecanum-800.webp   800w,
-                    assets/images/project-mecanum-1024.webp 1024w,
-                    assets/images/project-mecanum-1280.webp 1280w
-                  "
-                  sizes="
-                    (max-width: 760px) calc(104vw - 41px),
-                    (max-width: 1400px) 44.5vw,
-                    625px
-                  "
-                  alt="연구실에서 주행 중인 매카넘 휠 로봇"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                /><span class="card-type">로봇·주행</span
-                ><span class="image-arrow" aria-hidden="true">↗</span>
-              </button>
-              <div class="project-text">
-                <h3>
-                  <button data-project="mecanum">실내 자율주행 플랫폼</button>
-                </h3>
-                <p>
-                  매카넘 휠 플랫폼에 실내 측위와 자율주행 기능을 통합합니다.
-                </p>
-                <ul class="project-facts" aria-label="사례 주요 사양">
-                  <li>매카넘 휠</li>
-                  <li>실내 SLAM</li>
-                  <li>장애물 회피</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-card extra-project" hidden>
-              <button
-                class="project-image"
-                data-project="manipulator"
-                aria-label="4축 매니퓰레이터 영상 보기"
-              >
-                <img
-                  src="assets/images/project-manipulator.jpg"
-                  srcset="
-                    assets/images/project-manipulator-480.webp   480w,
-                    assets/images/project-manipulator-640.webp   640w,
-                    assets/images/project-manipulator-800.webp   800w,
-                    assets/images/project-manipulator-1024.webp 1024w,
-                    assets/images/project-manipulator-1280.webp 1280w
-                  "
-                  sizes="
-                    (max-width: 760px) calc(104vw - 41px),
-                    (max-width: 1400px) 44.5vw,
-                    625px
-                  "
-                  alt="동작을 시험 중인 4축 매니퓰레이터"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                /><span class="card-type">기구·제어</span
-                ><span class="image-arrow" aria-hidden="true">↗</span>
-              </button>
-              <div class="project-text">
-                <h3>
-                  <button data-project="manipulator">4축 매니퓰레이터</button>
-                </h3>
-                <p>반복 하중을 고려한 구조와 정밀 위치 제어를 개발합니다.</p>
-                <ul class="project-facts" aria-label="사례 주요 사양">
-                  <li>4축 제어</li>
-                  <li>반복 하중 고려</li>
-                  <li>정밀 위치 제어</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-card extra-project" hidden>
-              <button
-                class="project-image"
-                data-project="odt"
-                aria-label="전방향 러닝 플랫폼 영상 보기"
-              >
-                <img
-                  src="assets/images/project-odt.jpg"
-                  srcset="
-                    assets/images/project-odt-480.webp   480w,
-                    assets/images/project-odt-640.webp   640w,
-                    assets/images/project-odt-800.webp   800w,
-                    assets/images/project-odt-1024.webp 1024w,
-                    assets/images/project-odt-1280.webp 1280w
-                  "
-                  sizes="
-                    (max-width: 760px) calc(104vw - 41px),
-                    (max-width: 1400px) 44.5vw,
-                    625px
-                  "
-                  alt="전방향 러닝 플랫폼의 보행 시험"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                /><span class="card-type">기구·제어</span
-                ><span class="image-arrow" aria-hidden="true">↗</span>
-              </button>
-              <div class="project-text">
-                <h3><button data-project="odt">전방향 러닝 플랫폼</button></h3>
-                <p>보행 방향을 예측해 360도 움직임을 지원합니다.</p>
-                <ul class="project-facts" aria-label="사례 주요 사양">
-                  <li>360° 보행</li>
-                  <li>모션 예측</li>
-                  <li>다축 서보 제어</li>
-                </ul>
-              </div>
-            </article>
-          </div>
-          <div class="more-row">
-            <button
-              id="more-projects"
-              class="button button-outline"
-              aria-expanded="false"
-              aria-controls="project-grid"
-            >
-              <span>프로젝트 더 보기</span
-              ><span class="more-icon" aria-hidden="true">＋</span></button
-            ><a
-              class="text-link"
-              href="https://blog.naver.com/aeyes_dev"
-              target="_blank"
-              rel="noopener noreferrer"
-              >기술 블로그 <span aria-hidden="true">↗</span></a
-            >
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="services"
-        class="expertise section-pad shell"
-        aria-labelledby="expertise-title"
-      >
-        <div class="section-top">
-          <div>
-            <p class="eyebrow">02 / EXPERTISE</p>
-            <h2 id="expertise-title">개발 분야</h2>
-          </div>
-          <p class="section-note">
-            신규 장비 개발 · 기존 장비 개조 · 알고리즘 고도화
-          </p>
-        </div>
-        <div class="expertise-list">
-          <article class="expertise-item">
-            <span class="item-number">01</span>
-            <div class="expertise-copy">
-              <h3>기구·로봇 플랫폼</h3>
-              <p>이동체와 실험 장비의 구조를 설계하고 제작합니다.</p>
-              <ul class="scope-list" aria-label="개발 범위">
-                <li>매카넘·애커먼 주행 구조, AGV·AMR 연구용 시제</li>
-                <li>배터리·드라이버·전원 분배·센서 통합</li>
-              </ul>
-            </div>
-            <ul class="skill-tags" aria-label="관련 기술">
-              <li>SolidWorks</li>
-              <li>구조 해석</li>
-              <li>AGV·AMR</li>
-            </ul>
-            <svg
-              class="expertise-icon"
-              viewBox="0 0 90 90"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              aria-hidden="true"
-            >
-              <path
-                d="m45 12 29 17v34L45 80 16 63V29L45 12Z M16 29l29 17 29-17M45 46v34M31 21l29 17v34"
-              />
-              <circle cx="45" cy="46" r="5" fill="currentColor" stroke="none" />
+      <a data-id="motion" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=HeD9CaVdBus" class="watch" aria-label="초정밀 2축 로보틱 헤드 개발 내용과 구동 영상 보기"><span><svg aria-hidden="true"><use href="#play"/></svg></span>개발 내용·영상</a>
+    </div>
+  </div>
+  <div class="process" role="group" aria-label="모션 제어 프로젝트의 문제 해결 과정">
+    <section class="step">
+      <h3><span>01</span>촬영 요구사항</h3>
+      <p>야구장과 축구장에서 AI로 선수를 추적하며 빠른 움직임도 부드럽게 촬영할 수 있는 카메라 시스템이 필요했습니다.</p>
+      <details class="fold" name="motion-steps">
+        <summary class="reveal" id="criteria" aria-controls="target">
+          <span class="closed-label">경기장 촬영 조건</span><span class="open-label">경기장 촬영 조건 접기</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path class="vertical" d="M12 4v16"/></svg>
+        </summary>
+        <section id="target" class="evidence" aria-labelledby="criteria">
+          <div class="test-graphic">
+            <div class="setup-title">축구장 촬영 개념도</div>
+            <svg class="apparatus field" viewBox="0 0 540 242" role="img" aria-label="카메라가 경기장 건너편으로 달리는 선수를 따라 촬영하는 상황을 위에서 본 개념도">
+              <rect x="62" y="12" width="416" height="192" rx="2" fill="#f6f9fe" stroke="#8299be" stroke-width="1.4"/>
+              <g stroke="#96abcd" stroke-width="1.35">
+                <path d="M270 12v192M62 53h63v110H62m0-81h24v52H62m0-45h-9v38h9M478 53h-63v110h63m0-81h-24v52h24m0-45h9v38h-9"/>
+                <path d="M125 84a32 32 0 0 1 0 48M415 84a32 32 0 0 0 0 48M62 22a10 10 0 0 0 10-10m396 0a10 10 0 0 0 10 10m0 172a10 10 0 0 0-10 10m-396 0a10 10 0 0 0-10-10"/>
+                <circle cx="270" cy="108" r="34"/>
+                <g fill="#96abcd"><circle cx="270" cy="108" r="2"/><circle cx="104" cy="108" r="1.5"/><circle cx="436" cy="108" r="1.5"/></g>
+              </g>
+              <path d="M196 215 322 22l66 66Z" fill="#164fee" fill-opacity=".095" stroke="#4875e8" stroke-width="1.3"/>
+              <path d="M196 215 354 58" stroke="#517bd9" stroke-dasharray="5 6" stroke-width="1.45"/>
+              <g stroke="#1651ed" stroke-width="2">
+                <path d="M147 71c48 19 90-42 185-14" stroke-dasharray="5 6" />
+                <path d="M374 62q12 4 23 15l-3-11m3 11-12-1"/>
+                <path d="M345 40h-8v9m0 18v9h8m18 0h8v-9m0-18v-9h-8"/>
+                <circle cx="354" cy="58" r="8" fill="#1651ed" stroke="white"/>
+              </g>
+              <g transform="translate(187 224) rotate(-45)" stroke="#152e56" stroke-width="2.3" fill="white">
+                <rect x="-15" y="-10" width="23" height="20" rx="3"/>
+                <path d="m8-4 12-6v20L8 4Z"/>
+              </g>
+              <g font-size="16" font-weight="650" stroke="none" fill="#193760">
+                <text x="161" y="231" text-anchor="end">카메라</text>
+                <text x="180" y="106" fill="#174cda" text-anchor="middle">선수 이동 경로</text>
+              </g>
             </svg>
-          </article>
-          <article class="expertise-item">
-            <span class="item-number">02</span>
-            <div class="expertise-copy">
-              <h3>PCB·임베디드</h3>
-              <p>장비용 PCB와 임베디드 제어기를 개발합니다.</p>
-              <ul class="scope-list" aria-label="개발 범위">
-                <li>제어 보드의 회로·PCB 설계와 전원·센서 인터페이스</li>
-                <li>STM32·ESP32 펌웨어와 센서·구동기 연동</li>
-              </ul>
-            </div>
-            <ul class="skill-tags" aria-label="관련 기술">
-              <li>회로·PCB 설계</li>
-              <li>STM32·ESP32</li>
-              <li>C/C++</li>
-            </ul>
-            <svg
-              class="expertise-icon"
-              viewBox="0 0 90 90"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              aria-hidden="true"
-            >
-              <rect x="12" y="12" width="66" height="66" rx="3" />
-              <rect x="32" y="32" width="26" height="26" />
-              <path
-                d="M20 25h25v7M58 40h12M40 58v12H22M58 51h9v16M25 44h7M50 20v12M25 58v6"
-              />
-              <circle cx="20" cy="25" r="3" />
-              <circle cx="70" cy="40" r="3" />
-              <circle cx="22" cy="70" r="3" />
-              <circle cx="67" cy="67" r="3" />
+          </div>
+          <div class="context">
+            <h4>선수가 방향을 바꿔도 화면 안에 담으려면?</h4>
+            <p>먼 곳을 확대해 촬영할수록 카메라의 작은 각도 변화도 화면에서는 크게 보입니다. 선수가 같은 속도로 달려도 카메라 가까이 지나갈 때는 헤드가 더 빨리 회전해야 합니다.</p>
+            <p>이 두 상황을 기준으로 헤드가 얼마나 정밀하고 빠르게 움직여야 하는지 검토했습니다.</p>
+          </div>
+        </section>
+      </details>
+    </section>
+    <section class="step">
+      <h3><span>02</span>설계 기준 도출</h3>
+      <p>촬영 거리와 선수의 이동 속도를 바탕으로 필요한 각도 분해능과 응답 속도, 두 축의 동기 제어 조건을 정했습니다.</p>
+      <details class="fold" name="motion-steps">
+        <summary class="reveal" id="design" aria-controls="analysis">
+          <span class="closed-label">다섯 가지 설계 질문</span><span class="open-label">다섯 가지 설계 질문 접기</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path class="vertical" d="M12 4v16"/></svg>
+        </summary>
+        <section id="analysis" class="evidence" aria-labelledby="design">
+          <h4>촬영 조건에서 도출한 다섯 가지 설계 기준</h4>
+          <table class="questions">
+            <thead><tr><th scope="col">설계 질문</th><th scope="col">설계 기준</th><th scope="col">검토 방법</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">멀리 있는 선수를 화면 안에 담으려면?</th><td>각도 분해능</td><td>촬영 거리와 화각을 기준으로 헤드가 얼마나 작은 각도까지 움직여야 하는지 분석했습니다.</td></tr>
+              <tr><th scope="row">화면이 계단식으로 끊겨 보이지 않으려면?</th><td>두 축의 동기화</td><td>팬과 틸트의 위치와 속도를 같은 주기로 제어하도록 알고리즘을 설계했습니다.</td></tr>
+              <tr><th scope="row">카메라 무게로 헤드가 처지지 않으려면?</th><td>구조 강성</td><td>카메라 하중을 반영한 구조해석으로 지지부의 변형과 응력을 확인했습니다.</td></tr>
+              <tr><th scope="row">움직이는 동안 카메라의 떨림을 줄이려면?</th><td>고유진동수</td><td>헤드의 고유진동수와 구동 시 발생하는 진동 주파수를 비교해 공진 가능성을 검토했습니다.</td></tr>
+              <tr><th scope="row">선수가 갑자기 방향을 바꿔도 따라가려면?</th><td>제어 응답 속도</td><td>선수의 이동 속도와 촬영 거리를 기준으로 헤드에 필요한 회전 속도와 제어 주기를 정했습니다.</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </details>
+    </section>
+    <section class="step">
+      <h3><span>03</span>설계·제작</h3>
+      <p>카메라의 처짐과 떨림을 줄이기 위해 강성과 고유진동수를 해석하고, 팬·틸트 기구와 제어 보드를 제작했습니다.</p>
+      <details class="fold" name="motion-steps">
+        <summary class="reveal" id="control" aria-controls="sync">
+          <span class="closed-label">기구·회로·제어 설계</span><span class="open-label">기구·회로·제어 설계 접기</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path class="vertical" d="M12 4v16"/></svg>
+        </summary>
+        <section id="sync" class="evidence" aria-labelledby="control">
+          <div class="context">
+            <h4>카메라의 무게와 회전 범위를 기구 설계에 반영했습니다.</h4>
+            <p>워크스페이스 분석과 간섭 검토로 카메라가 주변 구조물과 부딪히지 않는 범위를 확인했습니다. 목표 촬영 방향에 필요한 두 축의 회전각을 역기구학으로 구해 설계에 반영했습니다.</p>
+            <p>구조해석과 고유진동수 해석으로 처짐과 공진 가능성을 검토하고, 열해석으로 온도 분포를 확인했습니다.</p>
+          </div>
+          <dl class="engineering-list">
+            <dt>기구 제작</dt><dd>카메라를 지지하고 회전시키는 팬·틸트 기구 제작</dd>
+            <dt>전자회로</dt><dd>회로 설계, PCB 아트워크, 제어 보드 제작</dd>
+            <dt>펌웨어·통신</dt><dd>펌웨어 개발, PC 통신 연동, CAN 기반 구동기 제어</dd>
+            <dt>제어 알고리즘</dt><dd>CSP·CSV 프로파일을 활용한 두 축의 위치·속도 동기 제어</dd>
+          </dl>
+        </section>
+      </details>
+    </section>
+    <section class="step">
+      <h3><span>04</span>검증 결과</h3>
+      <p>두 축을 <strong>4,000&nbsp;Hz</strong>로 동기 제어했습니다. 20&nbsp;m 거리의 타깃을 이용한 시험에서 <strong>반복정밀도 0.001°</strong>를 확인했습니다.</p>
+      <details class="fold" name="motion-steps">
+        <summary class="reveal" id="method" aria-controls="setup">
+          <span class="closed-label">시험 구성 보기</span><span class="open-label">시험 구성 접기</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path class="vertical" d="M12 4v16"/></svg>
+        </summary>
+        <section id="setup" class="evidence" aria-label="반복정밀도 시험 구성">
+          <div class="test-graphic">
+            <div class="setup-title">시험 배치 개념도</div>
+            <svg class="apparatus" viewBox="0 0 540 174" role="img" aria-label="로보틱 헤드에 장착한 카메라와 20 m 떨어진 정밀 캘리브레이션 타깃의 배치">
+              <g stroke="#91a5c6" stroke-width="1.25">
+                <path d="M16 162H524M134 13V71M447 13V46"/>
+                <path d="M134 22H256M315 22H447"/>
+              </g>
+              <path stroke="#1653ed" stroke-width="1.85" d="m143 18-9 4 9 4m295-8 9 4-9 4"/>
+              <text x="288" y="29" text-anchor="middle" stroke="none" fill="#164fee" font-size="24" font-weight="700">20 m</text>
+              <path stroke="#1653ed" fill="#eff5ff" stroke-width="1.25" d="M134 75 447 53v67L134 95Z"/>
+              <path stroke="#1653ed" stroke-width="1.3" stroke-dasharray="6 6" d="M134 85H447"/>
+              <g stroke="#132746" stroke-width="2" fill="#fff">
+                <path d="M43 144h63v16H43zM49 136h51v8H49z"/>
+                <path d="M51 138h26q12 0 12-12V84H75v36q0 5-5 5H51z"/>
+                <rect x="34" y="62" width="63" height="47" rx="6"/>
+                <path d="M97 66h13v38H97zm13-2h18v42h-18zm18 4h6v34h-6zM40 63v45"/>
+                <circle cx="76" cy="85" r="16"/>
+                <circle cx="76" cy="85" r="11" stroke="#1653ed"/>
+                <path stroke-width="1.3" d="M113 67v36m4-36v36m4-36v36m4-36v36M44 76h9m-9 5h9m-9 5h9"/>
+                <path stroke="#1653ed" d="M44 149h61"/>
+                <path d="M476 121v37m-21 2h42"/>
+                <rect x="438" y="48" width="76" height="76" rx="3"/>
+              </g>
+              <g fill="#162f56" stroke="none">
+                <path id="tiles" d="M446 56h10v10h-10zm20 0h10v10h-10zm20 0h10v10h-10zm-30 10h10v10h-10zm20 0h10v10h-10zm20 0h10v10h-10z"/>
+                <use href="#tiles" y="20"/><use href="#tiles" y="40"/>
+              </g>
+              <g stroke="#1653ed" stroke-width="2.2" fill="none">
+                <path d="M22 68q-14 17 0 35m-8-32 8-3v8m-8 24 8 3v-8M36 46c1-14 75-14 76 0m-75-7-1 7 8-1m67-6 1 7-8-1"/>
+              </g>
             </svg>
-          </article>
-          <article class="expertise-item">
-            <span class="item-number">03</span>
-            <div class="expertise-copy">
-              <h3>자율주행·ROS2 통합</h3>
-              <p>실내 측위, 경로 추종, 장애물 회피 기능을 로봇에 적용합니다.</p>
-              <ul class="scope-list" aria-label="개발 범위">
-                <li>ROS2·Nav2 기반 주행 기능과 SLAM 통합</li>
-                <li>LiDAR·초음파를 이용한 사용자 추종과 장애물 회피</li>
-              </ul>
-            </div>
-            <ul class="skill-tags" aria-label="관련 기술">
-              <li>ROS2·Nav2</li>
-              <li>SLAM</li>
-              <li>센서 융합</li>
-            </ul>
-            <svg
-              class="expertise-icon"
-              viewBox="0 0 90 90"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              aria-hidden="true"
-            >
-              <path
-                d="M16 70V22h24v27h31V16M16 70h55V49"
-                stroke-dasharray="4 4"
-              />
-              <circle cx="16" cy="70" r="6" />
-              <circle cx="71" cy="16" r="6" />
-              <path d="m32 63 13-26 13 26-13-6-13 6Z" />
-            </svg>
-          </article>
-          <article class="expertise-item">
-            <span class="item-number">04</span>
-            <div class="expertise-copy">
-              <h3>비전 검사·정밀 측정</h3>
-              <p>
-                카메라 영상으로 제품을 검사하고 대상의 위치와 자세를 측정합니다.
-              </p>
-              <ul class="scope-list" aria-label="개발 범위">
-                <li>카메라·조명 조건에 맞춘 검사·인식·추적 알고리즘</li>
-                <li>마커 설계와 PnP·EKF 기반 3차원 자세 측정</li>
-              </ul>
-            </div>
-            <ul class="skill-tags" aria-label="관련 기술">
-              <li>OpenCV</li>
-              <li>PyTorch·YOLO</li>
-              <li>PnP·EKF</li>
-            </ul>
-            <svg
-              class="expertise-icon"
-              viewBox="0 0 90 90"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              aria-hidden="true"
-            >
-              <path
-                d="M12 29V12h17M61 12h17v17M78 61v17H61M29 78H12V61M5 45h80M45 5v80"
-              />
-              <circle cx="45" cy="45" r="24" />
-              <circle cx="45" cy="45" r="9" />
-            </svg>
-          </article>
-          <article class="expertise-item">
-            <span class="item-number">05</span>
-            <div class="expertise-copy">
-              <h3>모션·장비 제어</h3>
-              <p>모터 제어부터 장비 조작·모니터링 화면까지 개발합니다.</p>
-              <ul class="scope-list" aria-label="개발 범위">
-                <li>CAN 기반 다축 위치·속도 동기 제어, Modbus 장비 연동</li>
-                <li>WPF/C#·Android 기반 제어·모니터링 화면</li>
-              </ul>
-            </div>
-            <ul class="skill-tags" aria-label="관련 기술">
-              <li>CSP·CSV</li>
-              <li>CAN·Modbus</li>
-              <li>WPF·C#</li>
-            </ul>
-            <svg
-              class="expertise-icon"
-              viewBox="0 0 90 90"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              aria-hidden="true"
-            >
-              <rect x="19" y="19" width="52" height="52" rx="3" />
-              <rect x="32" y="32" width="26" height="26" />
-              <path
-                d="M32 7v12M45 7v12M58 7v12M32 71v12M45 71v12M58 71v12M7 32h12M7 45h12M7 58h12M71 32h12M71 45h12M71 58h12"
-              />
-            </svg>
-          </article>
-        </div>
-      </section>
-
-      <section
-        id="products"
-        class="products section-pad"
-        aria-labelledby="products-title"
-      >
-        <div class="shell">
-          <div class="section-top">
-            <div>
-              <p class="eyebrow">03 / PRODUCTS</p>
-              <h2 id="products-title">소프트웨어 제품</h2>
-            </div>
-            <p class="section-note">
-              설계 검토와 품질 검사 현장에서 바로 쓰는 자체 개발 소프트웨어입니다.
-            </p>
+            <div class="setup-labels"><span>카메라를 장착한 헤드</span><span>정밀 캘리브레이션 타깃</span></div>
           </div>
-          <div class="product-grid">
-            <article class="product-card">
-              <a
-                class="product-image"
-                href="/products/3d-viewer/"
-                aria-label="AEYES 3D Viewer 제품 페이지 보기"
-              >
-                <img
-                  src="products/3d-viewer/assets/viewer-main.webp"
-                  alt="AEYES 3D Viewer에서 STEP 조립품 파일을 연 3D CAD 뷰어 화면"
-                  width="1598"
-                  height="938"
-                  loading="lazy"
-                /><span class="image-arrow" aria-hidden="true">↗</span>
-              </a>
-              <div class="product-body">
-                <p class="product-kicker">WINDOWS · ANDROID · AI 연동</p>
-                <h3>
-                  <a href="/products/3d-viewer/"
-                    >AEYES 3D Viewer ·
-                    <span class="nowrap">STEP·STP 3D CAD 뷰어</span></a
-                  >
-                </h3>
-                <p>
-                  설계 프로그램 없이 STEP(STP)·IGES·STL 모델과 DXF·DWG 도면을
-                  바로 열고, 치수 측정·단면도·렌더링·부품 추출부터 Claude
-                  Code·Codex·Antigravity AI 연동(MCP)까지 지원합니다.
-                </p>
-                <ul class="project-facts" aria-label="주요 기능">
-                  <li>STEP · IGES · STL · DXF · DWG</li>
-                  <li>MCP 서버 AI 연동</li>
-                  <li>14일 무료 체험</li>
-                </ul>
-                <a class="product-link" href="/products/3d-viewer/"
-                  >제품 소개 · 체험판 다운로드
-                  <span aria-hidden="true">→</span></a
-                >
-              </div>
-            </article>
-            <article class="product-card">
-              <a
-                class="product-image"
-                href="/products/step-height-measurement/"
-                aria-label="단차 검사·측정 소프트웨어 제품 페이지 보기"
-              >
-                <img
-                  src="products/step-height-measurement/assets/panel-seam-capture-concept.webp"
-                  alt="미쓰도요 디지매틱 인디케이터와 무선 리모컨으로 판재 단차를 측정하는 모습"
-                  width="1440"
-                  height="960"
-                  loading="lazy"
-                /><span class="image-arrow" aria-hidden="true">↗</span>
-              </a>
-              <div class="product-body">
-                <p class="product-kicker">WINDOWS · 품질 검사 · 계측</p>
-                <h3>
-                  <a href="/products/step-height-measurement/"
-                    >단차 검사·단차 측정 소프트웨어</a
-                  >
-                </h3>
-                <p>
-                  미쓰도요 디지매틱 인디케이터 측정값을 무선 리모컨으로 수집해
-                  공차(OK·NG)를 판정하고, USB 웹캠 위치 사진과 함께 PDF·엑셀
-                  검사 보고서로 내보냅니다.
-                </p>
-                <ul class="project-facts" aria-label="주요 기능">
-                  <li>미쓰도요 543-700 연동</li>
-                  <li>USB 웹캠 위치 증빙</li>
-                  <li>PDF · 엑셀 보고서</li>
-                </ul>
-                <a class="product-link" href="/products/step-height-measurement/"
-                  >제품 소개 · 도입 안내 <span aria-hidden="true">→</span></a
-                >
-              </div>
-            </article>
+          <div class="test-copy">
+            <h4>카메라 영상으로 확인한 반복정밀도 0.001°</h4>
+            <ol>
+              <li><b>시험 배치</b><span>헤드에 카메라를 장착하고 20&nbsp;m 떨어진 곳에 정밀 캘리브레이션 타깃을 놓았습니다.</span></li>
+              <li><b>반복 구동</b><span>팬·틸트 두 축을 움직인 뒤 같은 방향으로 복귀시킬 때마다 영상 속 타깃의 위치를 측정했습니다.</span></li>
+              <li><b>편차 분석</b><span>회차별로 타깃의 위치가 얼마나 달라졌는지 통계적으로 분석해 헤드의 반복정밀도를 평가했습니다.</span></li>
+            </ol>
           </div>
-        </div>
-      </section>
-
-      <section
-        id="about"
-        class="company section-pad"
-        aria-labelledby="company-title"
-      >
-        <div class="shell company-grid">
-          <div>
-            <p class="eyebrow">04 / ABOUT AEYES</p>
-            <h2 id="company-title">주식회사 에이아이즈</h2>
-            <p class="company-description">
-              로봇과 자동화 장비를 개발합니다.<br />대전에서 연구하고, 울산에서
-              제작합니다.
-            </p>
-          </div>
-          <div class="partners">
-            <h3>협업 연구기관</h3>
-            <div class="partner-logos">
-              <img
-                src="assets/images/logo-kimm.jpg"
-                alt="한국기계연구원 KIMM"
-                width="791"
-                height="150"
-                loading="lazy"
-              /><img
-                src="assets/images/logo-etri.jpg"
-                alt="한국전자통신연구원 ETRI"
-                width="442"
-                height="148"
-                loading="lazy"
-              /><img
-                src="assets/images/logo-kari.jpg"
-                alt="한국항공우주연구원 KARI"
-                width="476"
-                height="150"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="contact"
-        class="contact section-pad"
-        aria-labelledby="contact-title"
-      >
-        <div class="shell contact-grid">
-          <div>
-            <p class="eyebrow">LET’S TALK</p>
-            <h2 id="contact-title">개발 문의</h2>
-            <p>필요한 장비와 기능, 희망 일정을 알려주세요.</p>
-            <a class="email-link" href="mailto:shjoo@aeyes.co.kr"
-              >shjoo@aeyes.co.kr <span aria-hidden="true">↗</span></a
-            ><button class="copy-email" id="copy-email">
-              이메일 주소 복사
-              <svg
-                width="13"
-                height="13"
-                viewBox="0 0 16 16"
-                fill="none"
-                stroke="currentColor"
-                aria-hidden="true"
-              >
-                <rect x="5" y="5" width="9" height="9" rx="1" />
-                <path d="M11 5V2H2v9h3" />
-              </svg></button
-            ><span id="copy-status" class="copy-status" role="status"></span>
-          </div>
-          <div class="locations">
-            <div>
-              <h3>대전 · 연구개발</h3>
-              <address>
-                대전광역시 유성구 테크노4로 17<br />대덕비즈센터 A717
-              </address>
-              <a
-                href="https://maps.google.com/?q=대전광역시+유성구+테크노4로+17"
-                target="_blank"
-                rel="noopener noreferrer"
-                >지도 보기 ↗</a
-              >
-            </div>
-            <div>
-              <h3>울산 · 생산</h3>
-              <address>울산광역시 북구 천마1로 35</address>
-              <a
-                href="https://maps.google.com/?q=울산광역시+북구+천마1로+35"
-                target="_blank"
-                rel="noopener noreferrer"
-                >지도 보기 ↗</a
-              >
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer class="footer">
-      <div class="shell footer-inner">
-        <a class="brand" href="#" aria-label="AEYES 처음으로"
-          >AEYES<span class="brand-dot"></span></a
-        ><span>© <span id="year">2026</span> AEYES. All rights reserved.</span
-        ><a class="footer-privacy" href="/privacy/">개인정보처리방침</a
-        ><a href="/eula/">사용권 계약</a
-        ><a href="/products/step-height-measurement/">단차 검사·측정 소프트웨어</a
-        ><a href="/products/3d-viewer/">AEYES 3D Viewer</a
-        ><a
-          href="https://blog.naver.com/aeyes_dev"
-          target="_blank"
-          rel="noopener noreferrer"
-          >기술 블로그 ↗</a
-        ><a
-          href="https://www.youtube.com/@%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%EC%97%90%EC%9D%B4%EC%95%84%EC%9D%B4%EC%A6%88"
-          target="_blank"
-          rel="noopener noreferrer"
-          >YouTube ↗</a
-        >
-      </div>
-    </footer>
-
-    <dialog id="project-dialog" aria-labelledby="dialog-title">
-      <div class="dialog-top">
-        <span class="eyebrow">AEYES PROJECT</span
-        ><button id="close-dialog" aria-label="프로젝트 영상 닫기">✕</button>
-      </div>
-      <h2 id="dialog-title"></h2>
-      <p id="dialog-description"></p>
-      <div id="video-container" class="video-container"></div>
-      <div class="dialog-bottom">
-        <span id="dialog-spec"></span>
-        <div class="dialog-links">
-          <a
-            id="technical-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            hidden
-            >기술 글 보기 ↗</a
-          ><a id="youtube-link" target="_blank" rel="noopener noreferrer"
-            >YouTube에서 보기 ↗</a
-          >
-        </div>
-      </div>
-    </dialog>
-  </body>
-</html>
+        </section>
+      </details>
+    </section>
+  </div>
+</article>
+</div>
+</section>
+<section class="wrap section" id="projects">
+<div class="tag">PROJECTS</div>
+<div class="headline"><h2>프로젝트 사례</h2><a href="https://blog.naver.com/aeyes_dev" target="_blank" rel="noopener">기술 블로그 <svg class="up"><use href="#arrow"/></svg></a></div>
+<p class="selection">에이아이즈가 수행한 약 34건의 프로젝트 중 일부를 영상으로 소개합니다.</p>
+<div class="grid" id="gallery">
+  <a class="work odt" data-id="odt" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=dt_D1lG4O5k" aria-label="전방향 러닝 플랫폼 영상과 설명 보기"><span class="shot"><img loading="lazy" src="assets/images/project-odt-1280.webp" alt=""><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span><small>기구·제어</small><strong>전방향 러닝 플랫폼</strong><span class="caption">보행 방향을 예측해 사용자가 한자리에서 어느 방향으로든 걸을 수 있게 합니다.</span></a>
+  <a class="work landing" data-id="landing" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=owjjG-0rWYw" aria-label="드론 랜딩 패드 영상과 설명 보기"><span class="shot"><img loading="lazy" src="assets/images/project-landing-pad-1280.webp" alt=""><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span><small>수평 제어</small><strong>드론 랜딩 패드</strong><span class="caption">차량이나 선박이 기울어져도 드론이 착륙할 면을 수평으로 유지합니다.</span></a>
+  <a class="work follow" data-id="follow" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=qU1RXsmZKLo" aria-label="사용자 추종 이동체 영상과 설명 보기"><span class="shot"><img loading="lazy" src="assets/images/project-follow-me-1280.webp" alt=""><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span><small>자율주행</small><strong>사용자 추종 이동체</strong><span class="caption">초음파와 LiDAR로 사용자 위치를 파악하고 장애물을 피해 따라갑니다.</span></a>
+</div>
+<details class="more">
+  <summary id="more" class="btn outline"><span class="closed-label">사례 더 보기</span><span class="open-label">사례 접기</span><svg aria-hidden="true"><use href="#plus"/></svg></summary>
+  <div id="extra">
+  <a class="demo-link" data-id="measurement" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=__xpV4BS0xM" aria-label="광학 자세 측정 시스템 영상과 설명 보기"><img loading="lazy" src="assets/images/project-measurement-1280.webp" alt=""><b>광학 자세 측정 시스템</b><small>10m 측정 거리 · 0.05° 정밀도 · 3자유도 자세 측정</small><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></a>
+  <a class="demo-link" data-id="mecanum" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Lm9HZR8afEM" aria-label="실내 자율주행 플랫폼 영상과 설명 보기"><img loading="lazy" src="assets/images/project-mecanum-1280.webp" alt=""><b>실내 자율주행 플랫폼</b><small>매카넘 휠 · 실내 SLAM · 장애물 회피</small><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></a>
+  <a class="demo-link" data-id="manipulator" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ii25sTff9G8" aria-label="4축 매니퓰레이터 영상과 설명 보기"><img loading="lazy" src="assets/images/project-manipulator-1280.webp" alt=""><b>4축 매니퓰레이터</b><small>4축 제어 · 고하중 대응 · 기구 설계</small><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></a>
+  <a class="demo-link" data-id="navigation" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=V8b9p72JH_s" aria-label="장애물 회피 알고리즘 비교 영상과 설명 보기"><img loading="lazy" src="assets/images/project-navigation-1280.webp" alt=""><b>장애물 회피 알고리즘 비교</b><small>ROS2 Nav2 · 알고리즘 5종 · 동적 장애물</small><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></a>
+  </div>
+</details>
+</section>
+<section id="services"><div class="wrap section split">
+<div><div class="tag">EXPERTISE</div><h2>개발 분야</h2><p>자율주행 로봇부터 정밀 측정 장비까지,<br>목표 성능과 사용 환경에 맞춰<br>기구와 전자회로, 소프트웨어를 통합합니다.</p></div>
+<div class="details">
+<details open><summary>기구 설계·해석 및 제작</summary><p>장착물을 포함한 기구의 동작 범위와 부품 간 간섭을 검토하고, 역기구학으로 목표 자세에 필요한 관절 각도를 구해 설계에 반영합니다. AGV·AMR과 실험 장비의 기구를 설계·제작하고 배터리, 모터 드라이버, 센서를 통합합니다.</p><small class="mech-list"><span>SolidWorks</span><span>워크스페이스 분석</span><span>역기구학</span><span>구조해석</span><span>고유진동수 해석</span><span>열해석</span></small></details>
+<details><summary>PCB·임베디드</summary><p>전원과 센서 인터페이스에 맞춰 제어 보드를 설계하고, 센서와 구동기를 연동하는 펌웨어를 개발합니다.</p><small>회로·PCB 설계　/　STM32·ESP32　/　C·C++</small></details>
+<details><summary>자율주행·ROS2 통합</summary><p>로봇이 실내에서 자신의 위치를 찾고 경로를 따라가도록 설계합니다. 초음파와 LiDAR로 사람을 따라가거나 장애물을 피하는 기능을 구현합니다.</p><small>ROS2·Nav2　/　SLAM　/　센서 융합</small></details>
+<details><summary>비전 검사·정밀 측정</summary><p>카메라와 조명 조건에 맞춰 검사와 추적 알고리즘을 개발합니다. 마커를 설계해 대상의 3차원 위치와 자세를 측정합니다.</p><small>OpenCV　/　PyTorch·YOLO　/　PnP·EKF</small></details>
+<details><summary>모션·장비 제어</summary><p>여러 모터의 위치와 속도를 동기화하고, 작업자가 장비를 조작하고 상태를 확인할 수 있는 화면을 개발합니다.</p><small>CAN·Modbus　/　CSP·CSV　/　WPF·C#</small></details>
+</div>
+</div></section>
+<section class="wrap split products" id="products">
+<div><div class="tag">PRODUCTS</div><h2>소프트웨어 제품</h2></div>
+<div><a href="/products/3d-viewer/"><strong>AEYES 3D Viewer</strong>3D CAD 뷰어 <svg class="up"><use href="#arrow"/></svg></a>
+<a href="/products/step-height-measurement/"><strong>단차 검사·측정 소프트웨어</strong>품질 검사 <svg class="up"><use href="#arrow"/></svg></a></div>
+</section>
+<section class="wrap section split about" id="about">
+  <div><div class="tag">ABOUT AEYES</div><h2>주식회사 에이아이즈</h2></div>
+  <address class="office">
+    <div><span>대전광역시 유성구 테크노4로 17</span> 대덕비즈센터 A717</div>
+    <a href="https://maps.google.com/?q=대전광역시+유성구+테크노4로+17" target="_blank" rel="noopener">지도 보기 <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </address>
+</section>
+<section id="contact"><div class="wrap section split">
+<div><div class="tag">CONTACT</div><h2>개발 문의</h2><p>개발하려는 장비와 목표 성능, 사용 환경을 알려주세요.</p></div>
+<div><a class="email" href="mailto:shjoo@aeyes.co.kr">shjoo@aeyes.co.kr <svg class="up"><use href="#arrow"/></svg></a>
+<div class="actions"><a id="mail" class="btn" href="mailto:shjoo@aeyes.co.kr">문의 양식으로 메일 쓰기 <svg class="up"><use href="#arrow"/></svg></a><button id="copy" hidden aria-live="polite">이메일 주소 복사</button></div></div></div>
+</section></main>
+<footer><div class="wrap"><a class="brand" href="#main" aria-label="에이아이즈 처음으로">AEYES<i></i></a><span>© <time id="year">2026</time> AEYES</span><a href="/privacy/">개인정보처리방침</a><a href="/eula/">사용권 계약</a><a href="https://blog.naver.com/aeyes_dev">기술 블로그 <svg class="up"><use href="#arrow"/></svg></a></div></footer>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="프로젝트 영상 닫기"><svg><use href="#plus"/></svg></button></form>
+<div id="screen"></div><div class="description"><small class="title-kicker" id="category" hidden></small><h2 id="title"></h2><div id="analysis-block" hidden>
+  <p>야구장과 축구장에서 AI로 선수를 추적하며 촬영하는 카메라 시스템이 필요했습니다. 먼 거리에서도 선수를 놓치지 않도록 헤드의 각도 분해능과 제어 응답 속도를 검토하고, 화면이 끊기지 않도록 팬·틸트 동기 제어 조건을 정했습니다.</p>
+  <dl class="checks">
+    <dt>워크스페이스 분석</dt><dd>카메라 장착 시 도달 가능한 촬영 방향과 회전 범위</dd>
+    <dt>간섭 검토</dt><dd>회전 경로에서 카메라와 주변 구조물의 충돌 가능성</dd>
+    <dt>역기구학</dt><dd>목표 촬영 방향에 필요한 팬·틸트 각도</dd>
+    <dt>구조해석</dt><dd>하중이 걸릴 때의 응력과 변형</dd>
+    <dt>고유진동수 해석</dt><dd>고유진동수와 공진 가능성</dd>
+    <dt>열해석</dt><dd>발열에 따른 온도 분포</dd>
+  </dl>
+</div><p id="desc"></p><small id="data"></small><div><a id="youtube" target="_blank" rel="noopener">YouTube에서 보기 <svg class="up"><use href="#arrow"/></svg></a><a id="log" target="_blank" rel="noopener">개발 기록 <svg class="up"><use href="#arrow"/></svg></a><a href="#contact" id="ask">관련 개발 문의 <svg class="up"><use href="#arrow"/></svg></a></div></div></dialog>
+</body></html>
